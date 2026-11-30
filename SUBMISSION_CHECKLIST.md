@@ -36,11 +36,10 @@ Preview: https://right-ocelot-077180.framer.app
 - ✅ One Projects collection (6 fictional projects) drives Work, Home
   stacking, and Project pages; `cms/projects.md` + `cms/projects.csv`
   match the live fields (gate 6 edit test passed).
-- ⚠️ Contact form connected to cory@ignitebright.com, required fields,
-  visible success state: the live test showed validation and the success
-  state. **Delivery unconfirmed:** the address shows as unverified in
-  Framer until the confirmation email is clicked, then check the inbox
-  for the "QA test (Kinetic build)" enquiry.
+- ✅ Contact form connected to cory@ignitebright.com, required fields,
+  visible success state: live test showed validation and the success
+  state, and Cory confirmed the "QA test (Kinetic build)" enquiry arrived
+  (2026-11-30).
 - ✅ Every link resolves (14/14); no empty CMS entries; no scratch pages;
   project titled "Kinetic — Motion Portfolio".
 - ⚠️ H1 / landmark / contrast floor per gate 9: passes. **GoReview audit
@@ -63,8 +62,7 @@ Preview: https://right-ocelot-077180.framer.app
 
 **Cory's steps**
 
-- 🔲 Verify cory@ignitebright.com in Framer, then confirm the QA test
-  enquiry arrived.
+- ✅ Confirmed the QA test enquiry arrived (2026-11-30).
 - 🔲 Run GoReview; fix anything it flags.
 - 🔲 Scroll the published preview end to end, phone + desktop.
 - 🔲 Creator → New Template submission (Free).

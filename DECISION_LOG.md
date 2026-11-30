@@ -128,3 +128,5 @@ contradicts it; never let an unevidenced call harden into lore.
   preview is on the free plan, so the "Made in Framer" badge and the
   "Edit Content" button were hidden in the capture browser only. All
   pixels are otherwise the live preview.
+- **D22 — Gate 10 closed (2026-11-30).** Cory confirmed the live test
+  enquiry arrived at cory@ignitebright.com, closing D18's open item.

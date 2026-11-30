@@ -16,7 +16,7 @@
 | 7 · Performance politeness | ⚠️ partial | Images served by Framer's CDN at responsive widths (uploads 130–630KB). Moving layers outside the hero: ≤ 4 per viewport by construction. **Jank on a real phone not tested** (headless only). |
 | 8 · Motion-off sanity | ✅ (method changed, see note) | All 98 text blocks on Home checked after a full scroll, with and without `prefers-reduced-motion`: 79 at full opacity; the other 19 are the faded scroll cue plus the three stack cards' text in their intended dimmed state. Reveals start at 20% opacity, never 0. |
 | 9 · Accessibility floor | ✅ except GoReview | 1 H1 per page on all 9 routes; header/nav/main/footer present; every form field wrapped in a `<label>`; body text bone on #101014 ≈ 16:1; orange used only for labels ≥12px caps + buttons with ink text. Only `<img>` without alt = decorative footer background. **GoReview not run** (Framer plugin, needs the editor UI). |
-| 10 · Form, links, 404 | ✅ / ⚠️ | 14 unique internal links all 200. `/no-such-page-qa` → HTTP 404 with the custom page. Empty submit blocked (name, email, message required); test submission showed the success state. **Inbox delivery unconfirmed**: Framer lists cory@ignitebright.com as unverified until the confirmation email is clicked. |
+| 10 · Form, links, 404 | ✅ | 14 unique internal links all 200. `/no-such-page-qa` → HTTP 404 with the custom page. Empty submit blocked (name, email, message required); test submission showed the success state. Cory confirmed the test enquiry arrived at cory@ignitebright.com. |
 
 **Gate 8 note.** The spec says to duplicate Home with effects stripped. I
 checked the live page programmatically instead, so no scratch page is left
