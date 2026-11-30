@@ -36,14 +36,14 @@ three places. Drag items in the CMS to reorder the stack.
 - Bring Scroll Speed values closer to 100 for subtler depth.
 - Set reveal offsets to 0 and keep only the fade.
 - Remove the band skew and keep the ticker.
-- Visitors who ask their OS for reduced motion get Framer’s
-  reduced-motion handling, and no content depends on an effect to be
-  visible: reveals start at 20% opacity, never zero.
+- No content depends on an effect to be visible: reveals start at 20%
+  opacity, never zero, so the page reads fine with every effect switched
+  off.
 
 ### Breakpoints
-Desktop (1200), tablet (810) and phone (390). Parallax distances are
-halved on tablet and quartered on phone; the horizontal gallery becomes a
-swipeable row on phone.
+Desktop (1200), tablet (810) and phone (390). Parallax is gentler on
+smaller screens, the stacking cards get shorter, and every two-column split
+becomes a single column.
 
 ### More from Ignite Bright
 - Waymark: free link-in-bio template, ten styles. *(link added on publish)*

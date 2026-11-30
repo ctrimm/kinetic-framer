@@ -112,3 +112,19 @@ contradicts it; never let an unevidenced call harden into lore.
   — Arlo (Kinetic demo)"). Framer reports the address as unverified
   until the confirmation email is clicked. Gate 10 stays open until a
   test submission lands.
+- **D19 — Scroll-target transforms progress over the target's own height
+  (2026-11-30).** Measured on the live preview: with targets at the
+  section top and bottom, the gallery strip only moved while the end
+  target crossed the viewport. Fix: both targets start at the section
+  top, and the end target is 220vh tall (the pinned span). Re-measured
+  linear travel across the whole pin. Documented in Start Here for
+  remixers.
+- **D20 — Motion-off gate checked on the live page, not a duplicate
+  (2026-11-30).** §7 forbids scratch pages, so gate 8 ran in Playwright
+  (opacity audit of every text block after a full scroll, with and
+  without reduced motion) instead of a stripped duplicate of Home. Site
+  setting "reduced motion" is on.
+- **D21 — Gallery captures hide free-plan chrome (2026-11-30).** The
+  preview is on the free plan, so the "Made in Framer" badge and the
+  "Edit Content" button were hidden in the capture browser only. All
+  pixels are otherwise the live preview.
