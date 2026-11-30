@@ -57,3 +57,18 @@ contradicts it; never let an unevidenced call harden into lore.
   build needs the Framer MCP (Studio agent or Claude Code with Framer
   connected). The no-tools fallback is full repo-side prep with an
   honest PR — never a claimed-but-unbuilt project (§2).
+- **D11 — Imagery is provided, not build-agent work (2026-11-29).** At
+  Cory's word ("add the AI generated art and imagery that this spec
+  calls for"), Atlas generated the full set the same day the spec was
+  seeded: 28 images (6 projects × hero + 3 gallery, plus home hero,
+  studio space, studio team, CTA background) + 6 covers derived as 3:2
+  centre crops of the heroes by `assets/organize.py`. Each project set
+  shares one grade (Emberline ember-orange, North Pier blue-grey,
+  Pulsegrid neon-on-black, Fieldnotes sage, Maison Verre warm amber,
+  Low Orbit deep navy). Verified firsthand by Atlas on contact sheets
+  (`assets/qa/`) plus a full-resolution check of the one image with
+  paper in frame (studio-team: storyboard sketches, no readable text).
+  The build agent uploads these files per `assets/ASSETS.md` and does
+  not regenerate — the Turnaround D12 pattern, where provided imagery
+  superseded the in-spec generation plan. One accepted nit: Low Orbit
+  gallery-3's board reads greener than its hero's star map.

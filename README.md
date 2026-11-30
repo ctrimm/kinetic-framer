@@ -48,6 +48,9 @@ project imagery. No real brands, no real people, nothing to license.
 
 ## Status
 
-Seeded 2026-11-29. Not yet built. The build runs in a session with Framer
-tools (Framer MCP) from `AGENT_INSTRUCTIONS.md`; see that file §2 for the
-environment rules and the no-Framer-tools fallback path.
+Seeded 2026-11-29, with the full imagery set generated and verified the
+same day: 28 AI images + 6 derived covers under `assets/` (manifest at
+`assets/ASSETS.md`) — the build uploads them as-is. Not yet built in
+Framer. The build runs in a session with Framer tools (Framer MCP) from
+`AGENT_INSTRUCTIONS.md`; see that file §2 for the environment rules and
+the no-Framer-tools fallback path.

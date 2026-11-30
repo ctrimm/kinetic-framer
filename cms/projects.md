@@ -36,6 +36,7 @@ as any live change.
 6. **Low Orbit** — Digital, 2024 — site + motion for a fictional
    board-game publisher; deep-space grade.
 
-Imagery: AI-generated, one coherent set per project (cover, hero, 3–5
-gallery frames, same palette/grade within a project). No real brands,
-logos, recognisable people, or licensed stock (DECISION_LOG D6).
+Imagery: PROVIDED in `assets/projects/<slug>/` — `hero.jpg`,
+`cover.jpg` (derived crop of the hero), `gallery-1.jpg`–`gallery-3.jpg`,
+one coherent graded set per project. Full manifest: `assets/ASSETS.md`.
+Do not regenerate (DECISION_LOG D6, D11).

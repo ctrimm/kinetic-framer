@@ -172,12 +172,13 @@ Category (Film / Brand / Digital), Cover image, Hero image, Gallery
 (3–5 images), Overview (2 short paragraphs), Services (text list),
 Featured (boolean — drives Home stacking, exactly 3 featured).
 
-Six fictional projects, mixed categories and years (2024–2026), each with
-AI-generated imagery made as a coherent set per project (same palette /
-grade across its images). No real brands, logos, people, or licensed
-stock anywhere (D6). Seed content lives in `cms/` and must match the live
-collection exactly; if a field changes in Framer, update `cms/` in the
-same PR.
+Six fictional projects, mixed categories and years (2024–2026).
+**Imagery is PROVIDED** in `assets/` (28 generated images + 6 derived
+covers, manifest at `assets/ASSETS.md`, verified on contact sheets in
+`assets/qa/`) — upload those files to the CMS and pages exactly as the
+manifest maps them; do not generate replacement imagery (D11). Seed
+content lives in `cms/` and must match the live collection exactly; if
+a field changes in Framer, update `cms/` in the same PR.
 
 ## 6. QA gates (all must pass; record evidence in the PR)
 
