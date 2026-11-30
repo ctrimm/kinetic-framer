@@ -86,7 +86,7 @@ contradicts it; never let an unevidenced call harden into lore.
   milestone-1 check-in; stroke width 0.18 at 60% bone). Services images
   90. Testimonial columns 92 / 108. Footer CTA background 85. Ticker
   velocity 70 with 40% hover slow-down, plus a scroll-linked skew of
-  0 → -8° on the band (D2 of §3.2.2 kept, not dropped). Reveals: rise
+  0 → -8° on the band (§3.2.2: skew kept, not dropped). Reveals: rise
   16–40px over 0.8s, ease-out [0.22, 1, 0.36, 1], starting at 20%
   opacity, never 0, so nothing is hostage to motion (§3.1).
 - **D15 — Horizontal gallery = sticky pin + scroll-target transform
@@ -100,3 +100,15 @@ contradicts it; never let an unevidenced call harden into lore.
   Found while building the hero: Framer's `textStrokeWidth` scales with
   the glyph size, so autofit display type needs values like 0.18, not
   pixel values. Noted for remixers in Start Here.
+- **D17 — Responsive motion rule (2026-11-30).** Every Scroll Speed is
+  scaled toward 100 by half on tablet and a quarter on phone (e.g. 85 →
+  93 → 96, 115 → 108 → 104), which applies the §3.1 distance budget
+  mechanically. Gallery travel per breakpoint: -2176 / -2054 / -1610px
+  (stills 520 / 440 / 300px). The hero badge and scroll cue are hidden on
+  phone; the badge's link target is repeated by the stacking cards
+  directly below, so no content is lost.
+- **D18 — Contact form destination (2026-11-30).** Framer email
+  destination set to cory@ignitebright.com (subject "New project enquiry
+  — Arlo (Kinetic demo)"). Framer reports the address as unverified
+  until the confirmation email is clicked. Gate 10 stays open until a
+  test submission lands.
