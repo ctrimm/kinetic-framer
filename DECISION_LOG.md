@@ -72,3 +72,31 @@ contradicts it; never let an unevidenced call harden into lore.
   not regenerate — the Turnaround D12 pattern, where provided imagery
   superseded the in-spec generation plan. One accepted nit: Low Orbit
   gallery-3's board reads greener than its hero's star map.
+- **D12 — Category is an Option field, not free text (2026-11-30).**
+  The spec listed Category as Text. Built as a Framer Option field
+  (Film / Brand / Digital) so editors can't mistype a category and the
+  Work index can filter natively. Displayed via "option to display name".
+- **D13 — Added a Tagline field (2026-11-30).** The stacking cards and
+  Work index needed a one-line hook that the two-paragraph Overview can't
+  supply without truncation. One plain-text field; `cms/projects.md`
+  updated to match.
+- **D14 — Final motion values, Home (2026-11-30).** Parallax uses
+  Framer Scroll Speed where 100 = normal. Hero: outline ARLO 85, image
+  100, headline + badge 115 (Cory asked for a bolder outline at the
+  milestone-1 check-in; stroke width 0.18 at 60% bone). Services images
+  90. Testimonial columns 92 / 108. Footer CTA background 85. Ticker
+  velocity 70 with 40% hover slow-down, plus a scroll-linked skew of
+  0 → -8° on the band (D2 of §3.2.2 kept, not dropped). Reveals: rise
+  16–40px over 0.8s, ease-out [0.22, 1, 0.36, 1], starting at 20%
+  opacity, never 0, so nothing is hostage to motion (§3.1).
+- **D15 — Horizontal gallery = sticky pin + scroll-target transform
+  (2026-11-30).** Native build: a 320vh section, a sticky 100vh viewport
+  inside it, and a strip whose X runs from 0 to -2176px between two
+  scroll targets (section top, last 100vh). Each still's image drifts
+  -50 → +50px between the same targets, opposite the strip. Travel is
+  in px, tuned for a 1200px viewport; wider screens end with some blank
+  space after the last still. Tablet and phone get their own values.
+- **D16 — Text stroke width is relative to font size (2026-11-30).**
+  Found while building the hero: Framer's `textStrokeWidth` scales with
+  the glyph size, so autofit display type needs values like 0.18, not
+  pixel values. Noted for remixers in Start Here.
