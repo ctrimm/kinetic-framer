@@ -130,3 +130,17 @@ contradicts it; never let an unevidenced call harden into lore.
   pixels are otherwise the live preview.
 - **D22 — Gate 10 closed (2026-11-30).** Cory confirmed the live test
   enquiry arrived at cory@ignitebright.com, closing D18's open item.
+- **D23 — Inspiration-site review (2026-11-30).** Cory's reference list
+  was reviewed against the shipped build. motionsites.ai /
+  studio.motionsites.ai and jiro.build are paid prompt libraries that
+  output code components, so they conflict with D4 and were not used.
+  godly.website now redirects to recent.design (nothing studio-specific).
+  land-book.com blocked automated access (403). landdding.com is
+  paywalled after the first rows. fontinlogo.com gave no reason to change
+  Space Grotesk + Inter. footer.design, header.design and cta.gallery
+  gave five native-Framer candidates: (1) edge-to-edge ARLO wordmark
+  footer rising on scroll, (2) an Outcome CMS field on stacking cards and
+  project facts, (3) a hero availability chip, (4) a secondary "See the
+  work" CTA with sliding-arrow pills, (5) a nav that hides on scroll down
+  and returns on scroll up. **None applied yet.** The build stays as
+  published (`f910730d8`) until Cory picks which candidates to apply.
