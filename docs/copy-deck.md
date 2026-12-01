@@ -18,13 +18,13 @@ Every layer name in the Layers panel says what it does and at what speed.
 
 | # | Pattern | Where | Layers | How to retime or remove |
 |---|---|---|---|---|
-| 1 | Layered parallax hero | Home › Hero | Layer Back (85) · Hero Image (100) · Layer Front (115) · Badge (115) · Scroll Cue | Select a layer › Effects › Scroll Speed. Keep values between 80 and 120. Delete the effect to freeze a layer. |
+| 1 | Layered parallax hero | Home › Hero | Layer Back (85) · Hero Image (100) · Layer Front (115) · Badge (115) · Scroll Cue | Select a layer › Effects › Scroll Speed. Keep values between 80 and 120. Delete the effect to freeze a layer. Scroll Speed counts from the top of the page, so use it only near the top; further down, use a Scroll Transform tied to the section. |
 | 2 | Velocity-feel marquee | Home › Marquee | Band (skews on scroll) › Ticker | Ticker speed: Ticker › Velocity. Skew: Band › Scroll Transform, set both keyframes to 0° to remove. |
 | 3 | Sticky-stacking work | Home › Featured Work | Stack Card (sticky) › Card | Cards come from Projects where Featured is on, in CMS order. Change sticky Top to move where they pin. Remove the Card’s Scroll Transform to stop the scale-and-dim. |
 | 4 | Horizontal gallery | Home › Horizontal Gallery | Pinned Viewport › Strip · Image (drifts opposite) · Scroll Targets | Strip › Scroll Transform: the second keyframe’s X is the travel. Section height (320vh) sets how long it stays pinned. |
-| 5 | Parallax split sections | Home › Services, Studio › Manifesto and Process | Sticky Label Column · Image Frame (mid speed 90) | Sticky Top on the left column; Scroll Speed on the images. |
+| 5 | Parallax split sections | Home › Services and Testimonials, Studio › Manifesto and Process | Sticky Label Column · Image Frame › Image (scroll drift) · Testimonials › two Columns | Sticky Top on the left column. Images drift ±36px and the testimonial columns move in opposite directions, each through a Scroll Transform tied to its section, so the movement stays the same wherever the section sits on the page. |
 | 6 | Reveal system | Every heading, paragraph and image | Appear effects | Headlines rise 40px, body 16px, images scale from 1.06; all 0.8–1.2s ease-out. Change one, then copy-paste the effect to keep them consistent. |
-| 7 | Closing CTA | Every page footer (Site layout template) | Background (speed 85) · “Let’s make it move.” | Edit once in the Site layout template; every page updates. |
+| 7 | Closing CTA | Every page footer (Site layout template) | Background · “Let’s make it move.” | Edit once in the Site layout template; every page updates. |
 
 ### Your work, not ours
 All projects live in one CMS collection, **Projects**. It drives the Work
@@ -33,7 +33,7 @@ them) and every project page. Edit a title once and it changes in all
 three places. Drag items in the CMS to reorder the stack.
 
 ### Toning it down
-- Bring Scroll Speed values closer to 100 for subtler depth.
+- Bring Scroll Speed values closer to 100, and Scroll Transform offsets closer to 0, for subtler depth.
 - Set reveal offsets to 0 and keep only the fade.
 - Remove the band skew and keep the ticker.
 - No content depends on an effect to be visible: reveals start at 20%

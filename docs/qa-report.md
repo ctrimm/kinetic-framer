@@ -1,7 +1,7 @@
 # QA report — Kinetic (build of 2026-11-30)
 
 - **Framer project:** "Kinetic — Motion Portfolio" (`bEjiBAA23x9O5GZQ3W22`), Cory's Workspace (free plan)
-- **Published preview:** https://right-ocelot-077180.framer.app (version `f910730d8`)
+- **Published preview:** https://right-ocelot-077180.framer.app (re-published 2026-12-01 after the D24 fix)
 - **Method:** Framer MCP for the build; Playwright + Chromium against the live
   preview for every gate below. Scripts live outside the repo; results are summarised here.
 
@@ -28,6 +28,14 @@ a Framer branch and delete it afterwards.
 capture browser only (CSS on `#__framer-badge-container` and
 `#__framer-editorbar*`). They are still on the live site until it's
 published from a paid plan.
+
+**Gate 3 follow-up (2026-12-01, D24).** Cory found the testimonials broken
+on a ~1000px-wide window. The desktop parallax measurement above only
+covered the hero, at the top of the page. Scroll Speed further down was
+offset by hundreds of px. Fixed: those layers now use section-bound
+Scroll Transforms. Re-measured at 1280 / 1000 / 390: the testimonial
+columns drift linearly (−40→+40 / +60→−60px) and never overlap the
+heading. Drifting images never expose a gap inside their frames.
 
 **Known limits**
 - Gallery travel is in px (tuned per breakpoint), so on viewports wider

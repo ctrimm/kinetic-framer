@@ -144,3 +144,26 @@ contradicts it; never let an unevidenced call harden into lore.
   work" CTA with sliding-arrow pills, (5) a nav that hides on scroll down
   and returns on scroll up. **None applied yet.** The build stays as
   published (`f910730d8`) until Cory picks which candidates to apply.
+- **D24 — Scroll Speed only near the top of a page (2026-12-01).** Cory
+  reported that "Clients, in their words." had no motion and looked
+  broken. Measured on the live preview: Framer's Scroll Speed offsets a
+  layer by `scrollY × (1 − speed/100)`, counted from the top of the page.
+  So at about 8,000px the testimonial columns (92 / 108) were shifted
+  about ±600px: the right column covered the heading and the left one was
+  pushed out of the clipped section. Fix: layers further down the page
+  now use a Scroll Transform with `onScrollTarget` and viewport `end`. The
+  start target is a 1px marker at the top of the section, and the end
+  target is the section itself, so the drift is bounded and runs while
+  the section comes into view.
+  - Testimonial columns: −40→+40 and +60→−60px; no motion on phone,
+    where the columns stack.
+  - Services images: ±36px, within the 40px overscan.
+  - Studio layered imagery: back ±30px, front +80→−80px.
+  - Footer background: the transform did not progress inside the layout
+    template (stuck at its first keyframe), so it is static now.
+  - Work grid thumbs: kept Scroll Speed, because a CMS list can't hold
+    unique scroll targets. Set to 98 (99 on phone) so the offset stays
+    within the 48px overscan.
+  The hero, Project title and 404 keep Scroll Speed (offset is 0 at load).
+  Live check at 1280 / 1000 / 390: no image gaps, and the columns never
+  reach the heading or the section clip.
