@@ -103,6 +103,25 @@ Check that each result applies Site, reuses the components rather than
 new frames, uses only `Color/…` and `Text/…` styles, and copies a
 Motion/ pattern rather than inventing one. Where the agent guesses, add
 the rule to the skill and run the request again. Record the requests and
-outcomes in SUBMISSION_CHECKLIST. Then record the walkthrough: the page
-tour, opening a skill, one request and its result, and /tone-it-down on
-Home.
+outcomes in SUBMISSION_CHECKLIST.
+
+## Walkthrough video
+
+`marketplace/walkthrough.mp4` (1:50, 1920×1080, captions, no audio), with
+`marketplace/walkthrough-cover.png` as its cover:
+
+| Time | Shows |
+|---|---|
+| 0:00 | Title card |
+| 0:04 | Home: the named motion patterns in action |
+| 0:20 | Step 1: the Design System page (colors, type, components, each motion pattern with its live example, the example section) |
+| 1:12 | Step 2: the four skills |
+| 1:20 | Step 3: how to use them (open the agent chat, type a slash, the requests to try) |
+| 1:30 | Step 4: /tone-it-down, then Start Here's "Toning it down" section |
+| 1:45 | End card |
+
+It is rebuilt from `marketplace/walkthrough-src/`: `cards.js` renders the
+cards from `cards.html`, and `rec.js` records the captioned scrolls from the
+published site with Playwright, which ffmpeg then joins. It shows the published site, not the
+Framer editor, so a live agent clip can be spliced in at 1:30 if you
+record one.

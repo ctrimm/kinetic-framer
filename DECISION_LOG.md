@@ -266,3 +266,20 @@ contradicts it; never let an unevidenced call harden into lore.
     Both are fixed and published, then re-checked live.
   - **Still Cory's.** Real agent tests in a remix, the walkthrough video
     (with a custom cover), and the Agent tab in the composer.
+- **D29 — Walkthrough video; Project Card drops Scroll Speed (2026-12-11).**
+  - **Video.** Framer asks for a walkthrough video showing how to use the
+    template. `marketplace/walkthrough.mp4` (1:50, 1920×1080) is
+    recorded from the published site with captions, following Framer's
+    outline: a tour of the Design System page, the four skills, how to
+    run them, and /tone-it-down. It has a custom cover, because Framer
+    asks for one rather than an auto-picked frame.
+    - It can't show the Framer editor or a live agent run, because
+      neither can be driven from here.
+    - A ~20s clip Cory records can be spliced in at 1:30.
+  - **Project Card fix.** Recording the video showed the Design System
+    page's gallery example with its images pushed out of their frames.
+    Project Card's image used Scroll Speed (98, and 99 on Small), which
+    measures from the page top (D25). That was harmless near the top of
+    Work, but broke the card deep in a page, and would break it on any
+    page the agent builds. Scroll Speed was removed and the image fills
+    its frame. The hover zoom stays, and the Work page looks the same.

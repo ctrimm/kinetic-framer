@@ -105,10 +105,16 @@ Preview: https://right-ocelot-077180.framer.app
   | | | |
 
   Wherever the agent guesses, add the rule to the skill and rerun.
-- 🔲 **Walkthrough video** (Cory): a tour of the design system page,
-  opening a skill, one agent request and its result, and /tone-it-down
-  on Home. Give it a custom cover image (Framer asks for one rather than
-  an auto-picked frame).
+- ✅ **Walkthrough video** `marketplace/walkthrough.mp4` (1:50, 1920×1080,
+  no audio), with custom cover `marketplace/walkthrough-cover.png` (D29).
+  Captioned tour of Home's motion patterns and the Design System page,
+  then the four skills, how to use them, /tone-it-down and Start Here.
+  Source: `marketplace/walkthrough-src/`.
+- 🔲 **Optional: a live agent clip** (Cory). Framer's guide suggests
+  showing one or two real agent requests and their results. That needs a
+  screen recording of the Framer editor, which can't be made from here.
+  Record about 20s of `/design-system add a careers page` in a remix, and
+  it can be spliced in after the "How to use them" card (about 1:20).
 - 🔲 Composer → Agent tab → mark as Agent Template.
 - 🔲 Account and creator profile at least 7 days old, and no other new
   template submitted in the last 7 days (Marketplace rule; templates go
