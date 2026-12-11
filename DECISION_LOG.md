@@ -213,5 +213,5 @@ contradicts it; never let an unevidenced call harden into lore.
     image. Byline is now "Agent-ready motion portfolio" (28/34). Listing
     and README describe the skills. Start Here intro points to
     /design-system.
-  - **Gallery.** The six gallery stills are unchanged: the Button swap is
-    pixel-equivalent.
+  - **Gallery.** The six gallery stills are unchanged: the Button swap looked the same in
+    side-by-side screenshots (not re-captured).
