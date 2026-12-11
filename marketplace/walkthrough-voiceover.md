@@ -1,5 +1,9 @@
 # Kinetic walkthrough: voice-over script
 
+> **Status:** narrated and mixed (2026-12-11). The clips are in `vo/`, and the
+> result is `walkthrough-vo.mp4`. The mix raises `vo-03` by 5 dB
+> (`volume=5dB`) to match the other clips' loudness.
+
 This is the narration for `marketplace/walkthrough.mp4` (1:50, 1920×1080, no audio).
 Read it in order, one cue at a time. Each cue has a start time and a hard end
 time, so it lands on the picture it describes.

@@ -88,8 +88,9 @@ Free, as-is. More from Ignite Bright:
 - `og-image.png`: 1200×630 social and cover card. It calls out the Agent
   Template (skills + design system page). Source: `og-image.html`,
   rendered with Playwright at 1200×630. It is also the site's social image.
-- `walkthrough.mp4` + `walkthrough-cover.png`: the Agent Template
-  walkthrough video (1:50) and its custom cover
+- `walkthrough-vo.mp4` + `walkthrough-cover.png`: the narrated Agent
+  Template walkthrough video (1:50) and its custom cover. `walkthrough.mp4`
+  is the silent cut it's built from.
 - `demo.mp4`: ~20 seconds of pure scrolling through Home — the scroll is
   the pitch; capture from the published preview, check every transition
   frame by frame before submitting
@@ -98,8 +99,8 @@ Free, as-is. More from Ignite Bright:
 - Scroll the published preview end to end on a phone as well as desktop.
   If any moment janks or a layer escapes, it is not ready.
 - Test all four skills in a fresh remix with real requests
-  (SUBMISSION_CHECKLIST, Agent Template). Attach `walkthrough.mp4` as the
-  walkthrough video with `walkthrough-cover.png` as its cover.
+  (SUBMISSION_CHECKLIST, Agent Template). Attach `walkthrough-vo.mp4` (narrated) as
+  the walkthrough video with `walkthrough-cover.png` as its cover.
 - The "no code components" claim is structural — re-verify the project
   has none on submission day.
 - Name-collision check (formal) is a submission-day step
