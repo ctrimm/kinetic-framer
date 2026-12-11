@@ -69,9 +69,10 @@ contradicts it; never let an unevidenced call harden into lore.
   (`assets/qa/`) plus a full-resolution check of the one image with
   paper in frame (studio-team: storyboard sketches, no readable text).
   The build agent uploads these files per `assets/ASSETS.md` and does
-  not regenerate — the Turnaround @@D13@@ pattern, where provided imagery
+  not regenerate — the Turnaround D12 pattern, where provided imagery
   superseded the in-spec generation plan. One accepted nit: Low Orbit
   gallery-3's board reads greener than its hero's star map.
+- **D12 — Kinetic ships as an Agent Template (Cory, 2026-12-01).** Built agent-template-accessible from the start, per Framer's Agent Template guide (skills + design system page + walkthrough video). Spec lives in `AGENT_TEMPLATE.md`: styles-before-pages build rules, purpose-based style naming, one layout template, motion patterns as named design-system building blocks, four skills (/design-system, /add-project, /tone-it-down, /launch-check), a remix-and-ask test protocol, and Framer's six-point submission check. Rationale: Agent Templates are a browsable Marketplace category with a label and skill count on the listing, and Kinetic's premise (a motion system a remixer can open and learn) maps directly onto skills that teach the agent the same system.
 - **D13 — Category is an Option field, not free text (2026-11-30).**
   The spec listed Category as Text. Built as a Framer Option field
   (Film / Brand / Digital) so editors can't mistype a category and the
