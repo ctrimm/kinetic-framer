@@ -180,3 +180,38 @@ contradicts it; never let an unevidenced call harden into lore.
   - `01` is now a 1600×1000 diptych (scroll 0 / 380px), not 3224px wide.
   - `demo.mp4` is 20.5s and checked at 1s samples. The frame-by-frame
     check before submitting is still Cory's.
+- **D26 — Agent Template setup (2026-12-11).** Followed Framer's "How to
+  create an Agent template" guide:
+  - **Foundations and naming.** Color styles renamed by role
+    (`Color/Background`, `Surface`, `Text Primary`, `Text Muted`,
+    `Border`, `Accent`). Three added: `Border Strong`, `Surface Glass`,
+    `Overlay`.
+  - **Text styles.** Renamed by hierarchy (`Text/Display`, `H2`, `H3`,
+    `Body`, `Small`, `Label`). Ten added for roles that had inline type:
+    `Quote`, `Marquee`, `Stat`, `Filter`, `Small Strong`, `Nav`, `Logo`,
+    `Next Project`, `Button`, `Button Large`. They are applied in place of
+    the inline sizes.
+  - **Button component.** Four variants, each with a Hover state. It
+    replaced six hand-built buttons, with the same look.
+  - **Cleanup.** 99 generic frames renamed. New styles and the component
+    filed in asset folders.
+  - **Design System page.** `/design-system`, noindex, built on the Site
+    template.
+  - **Skills.** `design-system` covers pages, sections and widths, colors
+    with accent frequency, typography (never inline), components, motion
+    rules (including the Scroll Speed caveat from D24) and what to keep.
+    `add-project` covers CMS fields and the studio's voice. Both are
+    on-demand.
+  - **Why only two skills.** The guide says to keep skills focused, and
+    the motion rules belong in `design-system` because every new section
+    needs them.
+  - **Not done here.** Real agent testing in a remix and the walkthrough
+    video need the Framer editor, so they are Cory's
+    (SUBMISSION_CHECKLIST).
+  - **Marketing.** OG image remade to call out the Agent Template
+    (`marketplace/og-image.html` source) and set as the site's social
+    image. Byline is now "Agent-ready motion portfolio" (28/34). Listing
+    and README describe the skills. Start Here intro points to
+    /design-system.
+  - **Gallery.** The six gallery stills are unchanged: the Button swap is
+    pixel-equivalent.

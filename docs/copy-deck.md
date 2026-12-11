@@ -12,6 +12,8 @@ Contact copy lives in the Framer project; project copy is in
 is built with Framer’s own tools (Scroll Speed, Scroll Transforms, Sticky,
 Ticker and Appear effects), so you can select any layer, see why it moves,
 and change it in the right-hand panel. No code components, nothing hidden.
+Building a new page? Type /design-system in the agent chat, and see the
+Design System page for every style and component.
 
 ### The motion map
 Every layer name in the Layers panel says what it does and at what speed.

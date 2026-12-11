@@ -32,7 +32,7 @@ Preview: https://right-ocelot-077180.framer.app
 **Pages, CMS & hygiene (§4, §5, §7)**
 
 - ✅ Pages complete: Home, Work, Project (CMS template), Studio,
-  Contact, Start Here, custom 404, Privacy, Terms.
+  Contact, Start Here, Design System, custom 404, Privacy, Terms.
 - ✅ One Projects collection (6 fictional projects) drives Work, Home
   stacking, and Project pages; `cms/projects.md` + `cms/projects.csv`
   match the live fields (gate 6 edit test passed).
@@ -53,12 +53,42 @@ Preview: https://right-ocelot-077180.framer.app
   (`00`–`05` + `demo.mp4`, 20.5s; all re-captured 2026-12-11 after D24/D25), free-plan badge hidden in capture only
   (D21); video checked at sampled frames, not frame by frame.
 - ✅ OG image + favicon set present in `marketplace/` and set in the
-  Framer project (favicon, Apple touch icon, social image).
+  Framer project (favicon, Apple touch icon, social image). OG image
+  replaced 2026-12-11: it now calls out the Agent Template (D26).
 - ✅ Listing copy within limits: name "Kinetic" 7 chars (limit 20),
-  byline "Motion portfolio for studios" 28 chars (limit 34), price Free.
+  byline "Agent-ready motion portfolio" 28 chars (limit 34), price Free.
 - 🔲 Every listing claim re-checked against the shipped template on
   submission day, especially "no code components" (true at build: none
   in the project).
+
+**Agent Template (Framer guide "How to create an Agent template"; D26)**
+
+- ✅ Foundations: 9 color styles, 16 text styles, 3 link styles, all named
+  by role (`Color/…`, `Text/…`, `Link/…`) and filed in asset folders;
+  81 hardcoded colors replaced with styles. The exceptions are gradients,
+  the ARLO outline ink, and one hover tint.
+- ✅ Components with variants: Button (Primary / Secondary / Light /
+  Primary Large, each with a Hover state) replaces every hand-built
+  button. Nav and Submit Button were already components.
+- ✅ Every page uses the Site layout template (nav, closing CTA, footer).
+- ✅ No unused styles or components (audited 2026-12-11).
+- ✅ Layers named: no unnamed frames on the main pages, the template or the Nav.
+- ✅ Design System page (`/design-system`, noindex): every color and text
+  style with its name and when to use it, every Button variant, Nav and
+  Submit Button notes, layout and motion rules, an example section.
+  Live check: 200, no horizontal overflow at 1280 / 390, no console errors.
+- ✅ Skills saved in the project (Settings › Skills): `design-system`
+  and `add-project`, both on-demand, with names and descriptions;
+  references to pages, styles and components resolve.
+- 🔲 **Test with real agent requests in a remix** (Cory: the Framer
+  agent can't be driven from the MCP). Suggested: "/design-system add a
+  careers page", "/design-system add a pricing section to Studio",
+  "/add-project add a film project for a fictional ferry company".
+  Check that the agent reuses Button and the styles and applies Site, and
+  tighten the skill wherever it guesses.
+- 🔲 **Walkthrough video** (Cory): a tour of the design system page,
+  opening a skill, and one agent request and its result.
+- 🔲 Composer → Agent tab → mark as Agent Template.
 
 **Cory's steps**
 
