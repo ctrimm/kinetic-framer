@@ -110,6 +110,9 @@ Preview: https://right-ocelot-077180.framer.app
   Captioned tour of Home's motion patterns and the Design System page,
   then the four skills, how to use them, /tone-it-down and Start Here.
   Source: `marketplace/walkthrough-src/`.
+- 🔲 Voice-over: `marketplace/walkthrough-voiceover.md` has the timed
+  script (14 cues), the delivery notes and the mix command. Narrate it, mix it in, then attach
+  `walkthrough-vo.mp4` instead of the silent cut.
 - 🔲 **Optional: a live agent clip** (Cory). Framer's guide suggests
   showing one or two real agent requests and their results. That needs a
   screen recording of the Framer editor, which can't be made from here.
