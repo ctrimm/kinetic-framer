@@ -13,8 +13,8 @@ file in the same PR as any live change. CSV-ready version:
 | Slug | Slug (from Title) | URL: `/work/<slug>` |
 | Client | Plain text | Fictional client / brand |
 | Year | Number | 2024–2026 |
-| Category | Option | Film / Brand / Digital (D12: option, not free text) |
-| Tagline | Plain text | One line; stacking cards + Work index (D13) |
+| Category | Option | Film / Brand / Digital (D13: option, not free text) |
+| Tagline | Plain text | One line; stacking cards + Work index (D14) |
 | Cover | Image | 3:2 crop of the hero; Work index + stacking cards |
 | Hero | Image | Project-page hero, horizontal gallery stills |
 | Gallery | List of Image | 3 frames, one grade per project |

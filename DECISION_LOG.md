@@ -69,18 +69,18 @@ contradicts it; never let an unevidenced call harden into lore.
   (`assets/qa/`) plus a full-resolution check of the one image with
   paper in frame (studio-team: storyboard sketches, no readable text).
   The build agent uploads these files per `assets/ASSETS.md` and does
-  not regenerate — the Turnaround D12 pattern, where provided imagery
+  not regenerate — the Turnaround @@D13@@ pattern, where provided imagery
   superseded the in-spec generation plan. One accepted nit: Low Orbit
   gallery-3's board reads greener than its hero's star map.
-- **D12 — Category is an Option field, not free text (2026-11-30).**
+- **D13 — Category is an Option field, not free text (2026-11-30).**
   The spec listed Category as Text. Built as a Framer Option field
   (Film / Brand / Digital) so editors can't mistype a category and the
   Work index can filter natively. Displayed via "option to display name".
-- **D13 — Added a Tagline field (2026-11-30).** The stacking cards and
+- **D14 — Added a Tagline field (2026-11-30).** The stacking cards and
   Work index needed a one-line hook that the two-paragraph Overview can't
   supply without truncation. One plain-text field; `cms/projects.md`
   updated to match.
-- **D14 — Final motion values, Home (2026-11-30).** Parallax uses
+- **D15 — Final motion values, Home (2026-11-30).** Parallax uses
   Framer Scroll Speed where 100 = normal. Hero: outline ARLO 85, image
   100, headline + badge 115 (Cory asked for a bolder outline at the
   milestone-1 check-in; stroke width 0.18 at 60% bone). Services images
@@ -89,48 +89,48 @@ contradicts it; never let an unevidenced call harden into lore.
   0 → -8° on the band (§3.2.2: skew kept, not dropped). Reveals: rise
   16–40px over 0.8s, ease-out [0.22, 1, 0.36, 1], starting at 20%
   opacity, never 0, so nothing is hostage to motion (§3.1).
-- **D15 — Horizontal gallery = sticky pin + scroll-target transform
+- **D16 — Horizontal gallery = sticky pin + scroll-target transform
   (2026-11-30).** Native build: a 320vh section, a sticky 100vh viewport
   inside it, and a strip whose X runs from 0 to -2176px between two
   scroll targets (section top, last 100vh). Each still's image drifts
   -50 → +50px between the same targets, opposite the strip. Travel is
   in px, tuned for a 1200px viewport; wider screens end with some blank
   space after the last still. Tablet and phone get their own values.
-- **D16 — Text stroke width is relative to font size (2026-11-30).**
+- **D17 — Text stroke width is relative to font size (2026-11-30).**
   Found while building the hero: Framer's `textStrokeWidth` scales with
   the glyph size, so autofit display type needs values like 0.18, not
   pixel values. Noted for remixers in Start Here.
-- **D17 — Responsive motion rule (2026-11-30).** Every Scroll Speed is
+- **D18 — Responsive motion rule (2026-11-30).** Every Scroll Speed is
   scaled toward 100 by half on tablet and a quarter on phone (e.g. 85 →
   93 → 96, 115 → 108 → 104), which applies the §3.1 distance budget
   mechanically. Gallery travel per breakpoint: -2176 / -2054 / -1610px
   (stills 520 / 440 / 300px). The hero badge and scroll cue are hidden on
   phone; the badge's link target is repeated by the stacking cards
   directly below, so no content is lost.
-- **D18 — Contact form destination (2026-11-30).** Framer email
+- **D19 — Contact form destination (2026-11-30).** Framer email
   destination set to cory@ignitebright.com (subject "New project enquiry
   — Arlo (Kinetic demo)"). Framer reports the address as unverified
   until the confirmation email is clicked. Gate 10 stays open until a
   test submission lands.
-- **D19 — Scroll-target transforms progress over the target's own height
+- **D20 — Scroll-target transforms progress over the target's own height
   (2026-11-30).** Measured on the live preview: with targets at the
   section top and bottom, the gallery strip only moved while the end
   target crossed the viewport. Fix: both targets start at the section
   top, and the end target is 220vh tall (the pinned span). Re-measured
   linear travel across the whole pin. Documented in Start Here for
   remixers.
-- **D20 — Motion-off gate checked on the live page, not a duplicate
+- **D21 — Motion-off gate checked on the live page, not a duplicate
   (2026-11-30).** §7 forbids scratch pages, so gate 8 ran in Playwright
   (opacity audit of every text block after a full scroll, with and
   without reduced motion) instead of a stripped duplicate of Home. Site
   setting "reduced motion" is on.
-- **D21 — Gallery captures hide free-plan chrome (2026-11-30).** The
+- **D22 — Gallery captures hide free-plan chrome (2026-11-30).** The
   preview is on the free plan, so the "Made in Framer" badge and the
   "Edit Content" button were hidden in the capture browser only. All
   pixels are otherwise the live preview.
-- **D22 — Gate 10 closed (2026-11-30).** Cory confirmed the live test
-  enquiry arrived at cory@ignitebright.com, closing D18's open item.
-- **D23 — Inspiration-site review (2026-11-30).** Cory's reference list
+- **D23 — Gate 10 closed (2026-11-30).** Cory confirmed the live test
+  enquiry arrived at cory@ignitebright.com, closing D19's open item.
+- **D24 — Inspiration-site review (2026-11-30).** Cory's reference list
   was reviewed against the shipped build. motionsites.ai /
   studio.motionsites.ai and jiro.build are paid prompt libraries that
   output code components, so they conflict with D4 and were not used.
@@ -144,7 +144,7 @@ contradicts it; never let an unevidenced call harden into lore.
   work" CTA with sliding-arrow pills, (5) a nav that hides on scroll down
   and returns on scroll up. **None applied yet.** The build stays as
   published (`f910730d8`) until Cory picks which candidates to apply.
-- **D24 — Scroll Speed only near the top of a page (2026-12-01).** Cory
+- **D25 — Scroll Speed only near the top of a page (2026-12-01).** Cory
   reported that "Clients, in their words." had no motion and looked
   broken. Measured on the live preview: Framer's Scroll Speed offsets a
   layer by `scrollY × (1 − speed/100)`, counted from the top of the page.
@@ -167,7 +167,7 @@ contradicts it; never let an unevidenced call harden into lore.
   The hero, Project title and 404 keep Scroll Speed (offset is 0 at load).
   Live check at 1280 / 1000 / 390: no image gaps, and the columns never
   reach the heading or the section clip.
-- **D25 — Stacking cards: no page-scroll dim; gallery re-captured
+- **D26 — Stacking cards: no page-scroll dim; gallery re-captured
   (2026-12-11).** The Card's "scale + dim" Scroll Transform used trigger
   `onScroll` with no targets. That ties it to whole-page progress, so all
   three cards sat at about 0.88 opacity together. The incoming card was
@@ -180,7 +180,7 @@ contradicts it; never let an unevidenced call harden into lore.
   - `01` is now a 1600×1000 diptych (scroll 0 / 380px), not 3224px wide.
   - `demo.mp4` is 20.5s and checked at 1s samples. The frame-by-frame
     check before submitting is still Cory's.
-- **D26 — Agent Template setup (2026-12-11).** Followed Framer's "How to
+- **D27 — Agent Template setup (2026-12-11).** Followed Framer's "How to
   create an Agent template" guide:
   - **Foundations and naming.** Color styles renamed by role
     (`Color/Background`, `Surface`, `Text Primary`, `Text Muted`,
@@ -199,7 +199,7 @@ contradicts it; never let an unevidenced call harden into lore.
     template.
   - **Skills.** `design-system` covers pages, sections and widths, colors
     with accent frequency, typography (never inline), components, motion
-    rules (including the Scroll Speed caveat from D24) and what to keep.
+    rules (including the Scroll Speed caveat from D25) and what to keep.
     `add-project` covers CMS fields and the studio's voice. Both are
     on-demand.
   - **Why only two skills.** The guide says to keep skills focused, and

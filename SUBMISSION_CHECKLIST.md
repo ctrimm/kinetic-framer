@@ -21,11 +21,11 @@ Preview: https://right-ocelot-077180.framer.app
   screen evidence (`marketplace/00`–`05`, `demo.mp4`; measurements in
   the QA report).
 - ✅ Breakpoint budgets hold at desktop / 810 / 390: zero horizontal
-  overflow on 9 routes × 3 widths; speeds scaled ½ / ¼ toward 100 (D17).
+  overflow on 9 routes × 3 widths; speeds scaled ½ / ¼ toward 100 (D18).
 - ✅ Stacking follows CMS Featured + order with no page edits (gate 4,
   reorder test on the live preview, reverted).
 - ✅ Motion-off check reads complete and ordered (gate 8, run on the
-  live page instead of a duplicate; see D20).
+  live page instead of a duplicate; see D21).
 - ⚠️ ≤6 moving layers per viewport outside the hero, and images
   web-sized: yes. **Phone jank not tested on a real device.**
 
@@ -50,18 +50,18 @@ Preview: https://right-ocelot-077180.framer.app
 **Gallery & listing**
 
 - ✅ Gallery media in `marketplace/` captured from the published preview
-  (`00`–`05` + `demo.mp4`, 20.5s; all re-captured 2026-12-11 after D24/D25), free-plan badge hidden in capture only
-  (D21); video checked at sampled frames, not frame by frame.
+  (`00`–`05` + `demo.mp4`, 20.5s; all re-captured 2026-12-11 after D25/D26), free-plan badge hidden in capture only
+  (D22); video checked at sampled frames, not frame by frame.
 - ✅ OG image + favicon set present in `marketplace/` and set in the
   Framer project (favicon, Apple touch icon, social image). OG image
-  replaced 2026-12-11: it now calls out the Agent Template (D26).
+  replaced 2026-12-11: it now calls out the Agent Template (D27).
 - ✅ Listing copy within limits: name "Kinetic" 7 chars (limit 20),
   byline "Agent-ready motion portfolio" 28 chars (limit 34), price Free.
 - 🔲 Every listing claim re-checked against the shipped template on
   submission day, especially "no code components" (true at build: none
   in the project).
 
-**Agent Template (Framer guide "How to create an Agent template"; D26)**
+**Agent Template (Framer guide "How to create an Agent template"; D27)**
 
 - ✅ Foundations: 9 color styles, 16 text styles, 3 link styles, all named
   by role (`Color/…`, `Text/…`, `Link/…`) and filed in asset folders;
