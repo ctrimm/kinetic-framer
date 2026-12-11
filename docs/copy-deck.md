@@ -41,6 +41,10 @@ three places. Drag items in the CMS to reorder the stack.
 - No content depends on an effect to be visible: reveals start at 20%
   opacity, never zero, so the page reads fine with every effect switched
   off.
+- Or type /tone-it-down in the agent chat with a factor (0.5 halves the
+  movement), and it makes the same changes across every page and
+  breakpoint. Before you publish, /launch-check runs the full pre-launch
+  audit.
 
 ### Breakpoints
 Desktop (1200), tablet (810) and phone (390). Parallax is gentler on

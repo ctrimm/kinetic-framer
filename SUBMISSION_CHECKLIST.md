@@ -61,34 +61,58 @@ Preview: https://right-ocelot-077180.framer.app
   submission day, especially "no code components" (true at build: none
   in the project).
 
-**Agent Template (Framer guide "How to create an Agent template"; D27)**
+**Agent Template (Framer guide "How to create an Agent template" and the Agent Template Kit plugin; D27, D28)**
 
-- ✅ Foundations: 9 color styles, 16 text styles, 3 link styles, all named
-  by role (`Color/…`, `Text/…`, `Link/…`) and filed in asset folders;
-  81 hardcoded colors replaced with styles. The exceptions are gradients,
-  the ARLO outline ink, and one hover tint.
-- ✅ Components with variants: Button (Primary / Secondary / Light /
-  Primary Large, each with a Hover state) replaces every hand-built
-  button. Nav and Submit Button were already components.
+- ✅ Foundations: 9 color styles in the **Color** folder, 16 text styles
+  in the **Text** folder (the folder names the Kit plugin checks), 3 link
+  styles, all named by role. 81 hardcoded colors replaced with styles.
+  The exceptions are gradients, the ARLO outline ink, and one hover tint.
+- ✅ Components for every repeated part, filed in the Components folder:
+  Section Header, Project Card (Large/Medium/Small), Feature Card
+  (Large/Medium/Small), Testimonial, Stat, Numbered Point, Process Step,
+  Fact, Button, Nav, Submit Button. Instances are bound to the CMS where
+  the content comes from Projects (D28).
+- ✅ Named motion patterns: the Home sections are named `Motion/…`, and the
+  Design System page has a block per pattern with settings and a live
+  example (D28).
 - ✅ Every page uses the Site layout template (nav, closing CTA, footer).
 - ✅ No unused styles or components (audited 2026-12-11).
-- ✅ Layers named: no unnamed frames on the main pages, the template or the Nav.
+- ✅ Layers named: no frames called Frame or Stack on any page, the
+  template or the components (re-checked 2026-12-11).
 - ✅ Design System page (`/design-system`, noindex): every color and text
-  style with its name and when to use it, every Button variant, Nav and
-  Submit Button notes, layout and motion rules, an example section.
-  Live check: 200, no horizontal overflow at 1280 / 390, no console errors.
-- ✅ Skills saved in the project (Settings › Skills): `design-system`
-  and `add-project`, both on-demand, with names and descriptions;
-  references to pages, styles and components resolve.
+  style, every component and variant, layout rules, motion rules plus the
+  seven patterns with live examples, and an example section. Live check:
+  200, no horizontal overflow at 1280 / 390.
+- ✅ Four skills saved in the project (Settings › Skills), on-demand:
+  `design-system`, `add-project`, `tone-it-down`, `launch-check`. Each
+  description is 100 characters or fewer (the Kit plugin's limit). Asset
+  links resolve. Copies in `docs/skills/`.
+- ✅ `/launch-check` run by hand against the live site (2026-12-11): the
+  project page title was missing (now "{Title} — Arlo"), and three
+  images had no alt text (closing CTA background and two Design System
+  examples). Both are fixed. Titles, descriptions, the social image and
+  the 404 are present on every page.
+- ✅ Start Here's "Toning it down" section points to /tone-it-down and
+  /launch-check, with the same rules as the skill.
+- ✅ Listing has a "Ready for the Framer Agent" block naming all four
+  skills (MARKETPLACE_LISTING).
 - 🔲 **Test with real agent requests in a remix** (Cory: the Framer
-  agent can't be driven from the MCP). Suggested: "/design-system add a
-  careers page", "/design-system add a pricing section to Studio",
-  "/add-project add a film project for a fictional ferry company".
-  Check that the agent reuses Button and the styles and applies Site, and
-  tighten the skill wherever it guesses.
+  agent can't be driven from the MCP). At least two per skill, see
+  `docs/agent-template.md`. Record each request and outcome here:
+
+  | Request | Result | Skill change |
+  |---|---|---|
+  | | | |
+
+  Wherever the agent guesses, add the rule to the skill and rerun.
 - 🔲 **Walkthrough video** (Cory): a tour of the design system page,
-  opening a skill, and one agent request and its result.
+  opening a skill, one agent request and its result, and /tone-it-down
+  on Home. Give it a custom cover image (Framer asks for one rather than
+  an auto-picked frame).
 - 🔲 Composer → Agent tab → mark as Agent Template.
+- 🔲 Account and creator profile at least 7 days old, and no other new
+  template submitted in the last 7 days (Marketplace rule; templates go
+  live without review).
 
 **Cory's steps**
 

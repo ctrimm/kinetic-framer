@@ -216,3 +216,53 @@ contradicts it; never let an unevidenced call harden into lore.
     /design-system.
   - **Gallery.** The six gallery stills are unchanged: the Button swap looked the same in
     side-by-side screenshots (not re-captured).
+- **D28 — Agent Template: components, motion patterns, four skills (2026-12-11).**
+  Closes the gaps between the build and `AGENT_TEMPLATE.md` (D12), and
+  checks the template against what Framer itself asks for.
+  - **Research.** Sources: Framer's "How to create an Agent template"
+    guide and checklist; the Agent Template Kit plugin's checks; Framer
+    Academy's guidance on writing skills; Marketplace submission rules;
+    and three live agent-template listings. Findings that changed the
+    build:
+    - The Kit plugin looks for folders named "Color" and "Text", so the
+      asset folders were renamed from Colors and Text Styles.
+    - The plugin wants skill descriptions of 100 characters or fewer, so
+      all four were rewritten (93–99 characters).
+    - Academy recommends "must / prefer / can" wording, saying what to
+      protect, and a definition of done, so `design-system` was
+      rewritten that way.
+    - Listings that pass name each skill as `/command: what it does`
+      under an "agent ready" heading, so the listing does the same.
+  - **Components.** Section Header, Project Card, Feature Card,
+    Testimonial, Stat, Numbered Point, Process Step and Fact were made
+    from the existing frames, with no change in look. Card instances are
+    bound to the Projects CMS, and the variants switch by breakpoint.
+    All eleven components are filed in the Components folder. The Home
+    gallery tiles stay as frames, because their scroll transforms target
+    page-level markers.
+  - **Motion patterns.** The Home sections are named `Motion/Parallax
+    Hero`, `Motion/Marquee`, `Motion/Sticky Stack`, `Motion/Horizontal
+    Gallery`, `Motion/Split Section`, `Motion/Drift Columns`, and
+    `Motion/Closing CTA` in the template. The Design System page gives
+    each one a block with its default settings and a working example:
+    - The parallax example uses section-bound transforms rather than
+      Scroll Speed, which drifts this far down a page (D25).
+    - The gallery example uses its own pinned viewport and markers.
+  - **Feature Card minimum height.** The card keeps a 520px minimum for
+    the Home stack. The examples on the Design System page are set to
+    520–560px so they don't overlap.
+  - **Skills.**
+    - `tone-it-down` scales every distance by one factor and keeps
+      Sticky Stack, Reveal and the gallery strip's travel. Shrinking the
+      travel would hide the last images.
+    - `launch-check` audits pages, SEO, styles, links, the form, three
+      breakpoints and reduced motion.
+    - Start Here's "Toning it down" section now points to both skills.
+  - **Launch-check, run by hand.** It found:
+    - the project page had no title of its own (now "{Title} — Arlo");
+    - three images had no alt text: the closing CTA background and two
+      Design System examples.
+
+    Both are fixed and published, then re-checked live.
+  - **Still Cory's.** Real agent tests in a remix, the walkthrough video
+    (with a custom cover), and the Agent tab in the composer.

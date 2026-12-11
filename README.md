@@ -5,11 +5,13 @@ around motion: layered parallax, sticky-stacking case studies, a
 horizontal-scroll gallery, and scroll-linked reveals throughout. Scrolling
 the demo *is* the demo.
 
-Kinetic is also an **Agent Template**. Buyers type `/design-system` in
-Framer's agent chat to get new pages built from Kinetic's own layout
-template, styles and components, and `/add-project` to write case studies
-into the CMS in the studio's voice. A **Design System** page shows every
-building block. See `docs/agent-template.md`.
+Kinetic is also an **Agent Template** with four skills: `/design-system`
+builds new pages from Kinetic's own layout template, styles, components
+and motion patterns; `/add-project` writes case studies into the CMS in
+the studio's voice; `/tone-it-down` calms the motion site-wide by a
+factor; `/launch-check` audits the site before launch. A **Design
+System** page shows every building block, including a live example of
+each motion pattern. See `docs/agent-template.md`.
 
 ## Why this exists
 
@@ -35,7 +37,8 @@ catalog, in the lane of Waymark, Pip, and Snowdrift.
   manifesto. **Contact** — a working form with a success state.
 - **Design System** (`/design-system`, noindex) — every color style, text
   style and component variant with a note on when to use it, layout and
-  motion rules, and an example section. The agent's reference page.
+  motion rules, each named motion pattern with a live example, and an
+  example section. The agent's reference page.
 - **Start Here** — an in-template guide to every motion pattern used, where
   it lives, and how to tone it down.
 - One CMS collection (**Projects**, 6 fictional projects) drives the index,
@@ -59,5 +62,5 @@ project imagery. No real brands, no real people, nothing to license.
 
 Built 2026-11-30 in Framer via the Framer MCP: project **Kinetic — Motion
 Portfolio**, preview published at https://right-ocelot-077180.framer.app.
-All 10 pages (incl. Design System), 6-item CMS, 2 agent skills, desktop / tablet / phone. QA evidence:
+All 10 pages (incl. Design System), 6-item CMS, 11 components, 4 agent skills, desktop / tablet / phone. QA evidence:
 `docs/qa-report.md`; what's still open: `SUBMISSION_CHECKLIST.md`.
