@@ -50,7 +50,7 @@ Preview: https://right-ocelot-077180.framer.app
 **Gallery & listing**
 
 - ✅ Gallery media in `marketplace/` captured from the published preview
-  (`00`–`05` + `demo.mp4`, 19.8s), free-plan badge hidden in capture only
+  (`00`–`05` + `demo.mp4`, 20.5s; all re-captured 2026-12-11 after D24/D25), free-plan badge hidden in capture only
   (D21); video checked at sampled frames, not frame by frame.
 - ✅ OG image + favicon set present in `marketplace/` and set in the
   Framer project (favicon, Apple touch icon, social image).

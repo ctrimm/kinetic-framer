@@ -167,3 +167,16 @@ contradicts it; never let an unevidenced call harden into lore.
   The hero, Project title and 404 keep Scroll Speed (offset is 0 at load).
   Live check at 1280 / 1000 / 390: no image gaps, and the columns never
   reach the heading or the section clip.
+- **D25 — Stacking cards: no page-scroll dim; gallery re-captured
+  (2026-12-11).** The Card's "scale + dim" Scroll Transform used trigger
+  `onScroll` with no targets. That ties it to whole-page progress, so all
+  three cards sat at about 0.88 opacity together. The incoming card was
+  see-through, and the previous card's title showed through it. This is
+  visible in the 2026-11-30 `02-stacking.png`. A CMS list can't give each
+  card its own scroll target, so the effect was removed. The cards are
+  opaque and slide over each other on sticky alone (layer renamed
+  "Card"). Start Here row 3 updated. All six stills and `demo.mp4`
+  re-captured from the current preview at 1600×1000:
+  - `01` is now a 1600×1000 diptych (scroll 0 / 380px), not 3224px wide.
+  - `demo.mp4` is 20.5s and checked at 1s samples. The frame-by-frame
+    check before submitting is still Cory's.
