@@ -1,6 +1,6 @@
-# Agent Instructions — Kinetic
+# Agent Instructions — Swerve
 
-You are building **Kinetic**, a free Framer template: a motion-first
+You are building **Swerve**, a free Framer template: a motion-first
 portfolio for creative studios and videographers. Read this whole file
 before building anything. `DECISION_LOG.md` holds the calls already made —
 do not relitigate them; if the build proves one wrong, log a new entry with
@@ -13,7 +13,7 @@ motion tools so a remixer can open any layer and learn from it.
 
 ## 1. What ships
 
-- A Framer project, **"Kinetic — Motion Portfolio"**, with the pages in §4,
+- A Framer project, **"Swerve — Motion Portfolio"**, with the pages in §4,
   the CMS in §5, and the motion system in §3 applied throughout.
 - `cms/` in this repo: the Projects collection schema (`cms/projects.md`)
   and seed content for 6 fictional projects, matching the live CMS field
@@ -66,7 +66,7 @@ from scratch:
 
 Use these for structure, rhythm, and section patterns — do not copy a
 specific site's copy, branding, or assets. Framer Marketplace originality
-rules apply in full: Kinetic is an original template that *uses* motion
+rules apply in full: Swerve is an original template that *uses* motion
 patterns, not a recreation of any listed site or template.
 
 ## 3. The motion system
@@ -134,8 +134,9 @@ Demo content: fictional studio **Arlo** — creative direction, film, and
 brand motion. All copy is final copy (write it from
 `MARKETPLACE_LISTING.md`'s voice; no lorem, no placeholder text anywhere).
 
-Visual system: off-black `#101014` ground, bone `#F2F0EA` text, signal
-orange `#FF5A26` as the single accent. Display type: **Space Grotesk**
+Visual system: off-black `#101014` ground, bone `#F2F0EA` text, amber
+`#F2A93B` as the single accent (signal orange `#FF5A26` until the
+rename, D30). Display type: **Space Grotesk**
 (bold, tight tracking, oversized); body: **Inter**. One accent, two
 typefaces, no gradients except a subtle dark fade at image edges for
 legibility. (Typography reference process: fontinlogo.com — see what real
@@ -157,11 +158,11 @@ studio brands set their wordmarks in; do not copy one.)
 5. **Contact** — short intro, a **working form connected to
    cory@ignitebright.com with a visible success state** (§7), studio
    details, closing CTA.
-6. **Start Here** — what Kinetic is; the motion map (every §3.2 pattern,
+6. **Start Here** — what Swerve is; the motion map (every §3.2 pattern,
    which page, which layers, how to retime or remove it); how the CMS
-   drives Work/Home/Project; toning motion down; breakpoints note;
-   "More from Ignite Bright" cross-references with placeholder slots for
-   live URLs — never guess a URL.
+   drives Work/Home/Project; toning motion down; breakpoints note. (The
+   "More from Ignite Bright" block was removed in D30: Marketplace
+   guidelines ask for no unrelated promotion and no inactive links.)
 7. **404** (custom, on-brand, one gentle parallax moment), **Privacy**,
    **Terms** — finished starter pages, linked in the footer (§7).
 
@@ -203,7 +204,7 @@ a field changes in Framer, update `cms/` in the same PR.
    readable — proof nothing is hostage to motion (§3.1).
 9. Accessibility floor: one H1 per page, landmarks present, form fields
    labelled, contrast ≥ 4.5:1 for body text (bone on off-black passes;
-   check orange on off-black for large text only), GoReview audit run
+   check amber on off-black for large text only), GoReview audit run
    with 0 critical issues (§7).
 10. Forms, links, 404: Contact form delivers to the §7 address with a
     success state; every link on every page resolves; unknown URL
@@ -219,7 +220,7 @@ ship clean the first time:
 - Privacy and Terms pages finished (real starter copy, not stubs),
   linked in the footer of every page.
 - Custom 404. No dead links, no empty CMS entries, no scratch pages in
-  the project; project titled "Kinetic — Motion Portfolio".
+  the project; project titled "Swerve — Motion Portfolio".
 - GoReview audit before publishing the preview; fix what it flags.
 - After publishing: stranger test — open the preview in a clean /
   logged-out view and click through every page and the form.
@@ -234,5 +235,6 @@ ship clean the first time:
   run them.
 - Gallery images are screenshots / recordings of the **actual published
   preview**, badge-free — never mockups of what it should look like.
-- Name "Kinetic" is a working name (D3): the formal Marketplace
-  collision check is a submission-day gate, not a build blocker.
+- Name "Swerve" replaced the working name "Kinetic" (D3, D30), which
+  another Marketplace template already uses. Re-run the collision check
+  on submission day.

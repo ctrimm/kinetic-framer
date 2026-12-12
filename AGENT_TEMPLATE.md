@@ -1,6 +1,6 @@
-# Agent Template — Kinetic
+# Agent Template — Swerve
 
-Kinetic ships as a Framer **Agent Template**, not just a template.
+Swerve ships as a Framer **Agent Template**, not just a template.
 This file is the spec for that layer. It sits on top of
 `AGENT_INSTRUCTIONS.md` — the build follows that file as written, with
 the additions and naming rules below. Where the two files conflict on
@@ -36,7 +36,7 @@ rules beat page count. A small, well-structured template often works
 better than a big one. (Framer's example, Sift, is one home page plus
 a design system page and a single skill.)
 
-For Kinetic this is a natural fit, not a retrofit: the template's
+For Swerve this is a natural fit, not a retrofit: the template's
 whole premise is that a remixer opens layers and learns the motion
 system. The agent layer makes that system addressable — the skills
 below teach the agent the same rules the Start Here page teaches a
@@ -46,7 +46,7 @@ human.
 
 The agent reuses only what it can find: color styles, text styles,
 components, and layout templates. Anything one-off or hardcoded is
-harder for it to match. Kinetic's build therefore adds these rules
+harder for it to match. Swerve's build therefore adds these rules
 to `AGENT_INSTRUCTIONS.md` §3–§5:
 
 - **Styles before pages.** Create the color and text styles first and
@@ -68,7 +68,7 @@ to `AGENT_INSTRUCTIONS.md` §3–§5:
   will name them.
 - **Delete anything unused** — styles, components, pages — before
   submission, so the agent never picks up a dead end.
-- **Motion is part of the design system.** Kinetic's effects (Scroll
+- **Motion is part of the design system.** Swerve's effects (Scroll
   Speed parallax, Scroll Transform, sticky stacking, horizontal
   scroll, tickers, appear effects) are named, reusable section
   patterns, not per-page improvisation. Each pattern gets a name the
@@ -76,7 +76,7 @@ to `AGENT_INSTRUCTIONS.md` §3–§5:
   Stack`, `Motion/Horizontal Gallery`) and documented settings:
   effect type, distance/transform ranges per breakpoint, and the
   reduced-motion behaviour. Content is never hidden behind an effect
-  (already a Kinetic rule; the skills restate it as an agent rule).
+  (already a Swerve rule; the skills restate it as an agent rule).
 
 ## 3. The design system page
 
@@ -95,16 +95,16 @@ Keep it current: any later change to a component, style, or motion
 pattern updates this page in the same pass (same rule as the README
 experiment index — no follow-up debt).
 
-## 4. Skills Kinetic ships
+## 4. Skills Swerve ships
 
 Skills are created in the Framer project (Settings → Skills): a short
 name, a description that says when to use it, and the instructions.
-Each skill covers one task. Kinetic ships four:
+Each skill covers one task. Swerve ships four:
 
 ### `/design-system` — the core skill (required)
 
 The one buyers use most: build new pages and sections that look like
-Kinetic. Its instructions cover, per Framer's guide:
+Swerve. Its instructions cover, per Framer's guide:
 
 - **Pages:** apply the site layout template; section width and
   content max-width; the page rhythm (chaptered long-scroll, as on
@@ -132,7 +132,7 @@ collection drives.
 
 ### `/tone-it-down`
 
-Retune the motion system globally for buyers who want Kinetic
+Retune the motion system globally for buyers who want Swerve
 quieter: reduce parallax distances and transform ranges by a stated
 factor, slow the marquee, keep sticky stacking and reveals (they are
 structure, not decoration), and re-check that nothing ends up hidden
@@ -141,7 +141,7 @@ or mistimed. This is the agent version of the Start Here page's
 
 ### `/launch-check`
 
-Pre-launch audit in Kinetic's terms: layout template on every page,
+Pre-launch audit in Swerve's terms: layout template on every page,
 no hardcoded colors or inline type, form connected with a success
 state, design system page current, unused styles/components deleted,
 motion checked at all three breakpoints with reduced-motion on.
@@ -155,8 +155,8 @@ skills beat ten vague ones.
 Per Framer's guide, the test is asking the agent for pages the
 template does not include yet. Before submission:
 
-1. Remix Kinetic into a clean workspace.
-2. Invoke `/design-system` and ask for pages Kinetic does not ship —
+1. Remix Swerve into a clean workspace.
+2. Invoke `/design-system` and ask for pages Swerve does not ship —
    a services page, a pricing page, a journal index — plus a new
    hero section on an existing page.
 3. Check the results against the originals: the agent reused the
@@ -177,14 +177,14 @@ templates' demo videos). Outline, per Framer's guide:
 
 1. Quick tour of the Design System page.
 2. Open `/design-system` and show what it controls.
-3. Run one or two live agent requests — build a page Kinetic does
+3. Run one or two live agent requests — build a page Swerve does
    not ship, and `/tone-it-down` on the home page — and show the
    results.
 4. Keep it focused on what a buyer needs to get started.
 
 ## 7. Submission
 
-Framer's final check, applied to Kinetic:
+Framer's final check, applied to Swerve:
 
 1. Color styles, text styles, and components cover the whole template.
 2. Every page uses the layout template.
@@ -201,9 +201,9 @@ description limit.
 
 ## 8. What this does not change
 
-- Kinetic stays free, stays a funnel product, and keeps its page
+- Swerve stays free, stays a funnel product, and keeps its page
   list, CMS, and motion spec from `AGENT_INSTRUCTIONS.md`.
 - No code components: the agent layer is styles, components, pages,
-  and skills only — consistent with Kinetic's "no black boxes" rule.
+  and skills only — consistent with Swerve's "no black boxes" rule.
 - Submission, preview publishing beyond QA, and the video recording
   remain Cory's steps, as everywhere else in this repo.

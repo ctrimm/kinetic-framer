@@ -283,3 +283,39 @@ contradicts it; never let an unevidenced call harden into lore.
     Work, but broke the card deep in a page, and would break it on any
     page the agent builds. Scroll Speed was removed and the image fills
     its frame. The hover zoom stays, and the Work page looks the same.
+- **D30 — Rename to Swerve; amber accent; promo removed (2026-12-12).**
+  - **Why.** The first listing ("Kinetic Motion") was flagged by a
+    community member about 8 hours after going live. The likely causes
+    are in `MODERATION_REVIEW_2026-12-12.md`. The main one: another
+    Marketplace template is already called "Kinetic" (Gabriel Alves, a
+    gym template) and is also black with an orange accent and an orange
+    marquee band. A buyer scanning the grid could read ours as a copy.
+  - **Name.** "Swerve". Rejected after checks: Kinetic Motion, Tracking
+    Shot (Cory: no), and around 25 names already taken or too close to
+    an existing template. The `swerve` Marketplace slug was free and a
+    web search found no template of that name (2026-12-12). This
+    replaces D3's working name. Past entries keep "Kinetic" as written.
+  - **Accent.** `Color/Accent` changed from signal orange `#FF5A26` to
+    amber `#F2A93B`. Teal `#33D6C2` was tried first and published
+    briefly, but it clashed with the warm imagery. Amber keeps the warm
+    palette and still reads clearly as gold, not orange, next to the
+    other template. The link styles and the form's focus borders follow
+    the accent. The Submit Button error state is red (`rgb(255, 99, 88)`)
+    so it never matches the accent.
+  - **Promo removed.** Start Here's "More from Ignite Bright" block (cards
+    with no links) is gone, and so is the Ignite Bright line at the end
+    of the listing. Framer's guidelines ask for no unrelated promotion
+    and no inactive links.
+  - **Listing.** It now says plainly that all imagery is AI-generated
+    for the template, and that the template was built and published on
+    Framer's free plan.
+  - **Regenerated.** Favicon set and OG image (amber "S"; `og-image.html`
+    says "Swerve"), all gallery stills, `demo.mp4`, the walkthrough
+    cards and video, and the narrated cut. The site's social image,
+    favicon and Apple touch icon point to the new files. Project title:
+    "Swerve — Motion Portfolio". All four skills, page metadata, Start
+    Here, the Design System page, the footer, and Privacy/Terms say
+    Swerve.
+  - **Still open.** `vo-01` and `vo-14` say "Kinetic" and need
+    re-recording; until then the narrated cut leaves them out. The
+    repository keeps its `kinetic-framer` name.

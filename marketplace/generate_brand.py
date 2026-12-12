@@ -6,7 +6,7 @@ import os
 OUT = os.path.dirname(os.path.abspath(__file__))
 BG = (16, 16, 20)        # #101014
 BONE = (242, 240, 234)   # #F2F0EA
-ACCENT = (51, 214, 194)  # #33D6C2
+ACCENT = (242, 169, 59)  # #F2A93B
 GHOST = (70, 70, 82)
 
 def font(size):

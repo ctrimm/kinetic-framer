@@ -1,11 +1,16 @@
-# Marketplace Listing — Kinetic (paste-ready)
+# Marketplace Listing — Swerve (paste-ready)
 
 Submit at: Framer Marketplace → Creator → New Template. **Free.**
 Every claim below must match the template as actually built before
 submission (SUBMISSION_CHECKLIST).
 
 **Name**
-Kinetic
+Swerve
+
+(Renamed from "Kinetic", which another Marketplace template already uses;
+see DECISION_LOG D30. "swerve" was free as a Marketplace slug and no template
+named Swerve turned up in a web search on 2026-12-12. Re-check on
+submission day.)
 
 **Byline**
 Agent-ready motion portfolio
@@ -18,18 +23,18 @@ the walkthrough video (SUBMISSION_CHECKLIST, Agent Template).
 **Price:** **Free.**
 
 **Description**
-(1,976 characters; limit 2,000.)
+(1,890 characters; limit 2,000.)
 
-Most portfolios sit still. Kinetic moves. And now it builds with you.
+Most portfolios sit still. Swerve moves. And now it builds with you.
 
-Kinetic is a portfolio template for creative studios, filmmakers and motion designers, where the page itself is the proof of craft. A hero in three layers moving at three speeds, case studies that stack as you scroll, a gallery that runs sideways, and a closing call to action the size of a billboard.
+Swerve is a portfolio template for creative studios, filmmakers and motion designers, where the page itself is the proof of craft. A hero in three layers moving at three speeds, case studies that stack as you scroll, a gallery that runs sideways, and a closing call to action the size of a billboard.
 
 Every effect uses Framer's own motion tools: scroll speed, scroll transforms, sticky stacking, tickers and reveals. No code components and no black boxes. Open any layer to retime it or switch it off. A Start Here page maps every motion pattern and shows how to tone it down.
 
 Ready for the Framer Agent
-Kinetic is an Agent Template. A Design System page lays out its styles, components and seven motion patterns, and four skills teach Framer's agent to use them:
+Swerve is an Agent Template. A Design System page lays out its styles, components and seven motion patterns, and four skills teach Framer's agent to use them:
 
-• /design-system: build any new page or section from Kinetic's own styles, components and motion
+• /design-system: build any new page or section from Swerve's own styles, components and motion
 • /add-project: write a new case study into the CMS in the studio's voice
 • /tone-it-down: calm the motion across the whole site by a factor you choose
 • /launch-check: audit titles, alt text, styles, the form, links, breakpoints and reduced motion before launch
@@ -42,9 +47,9 @@ Inside:
 • Reusable components: Section Header, Project Card, Feature Card, Testimonial, Stat, Button, Nav and more
 • Desktop, tablet and phone layouts, with motion tuned per breakpoint
 
-The demo studio and its six projects are fictional, with imagery made for this template. Remix it and swap in your own work in minutes.
+The demo studio and its six projects are fictional, and all imagery is AI-generated for this template. Remix it and swap in your own work in minutes. Built and published on Framer's free plan.
 
-Free, as-is. Check out [Ignite Bright](https://www.framer.com/%40ignitebright/) for more Framer templates, components and vectors.
+Free, as-is.
 
 **Categories:** Templates / Portfolio (pick the closest live options at submission)
 
@@ -61,7 +66,7 @@ Free, as-is. Check out [Ignite Bright](https://www.framer.com/%40ignitebright/) 
 - `walkthrough-vo.mp4` + `walkthrough-cover.png`: the narrated Agent
   Template walkthrough video (1:50) and its custom cover. `walkthrough.mp4`
   is the silent cut it's built from.
-- `demo.mp4`: ~20 seconds of pure scrolling through Home — the scroll is
+- `demo.mp4`: ~22 seconds of pure scrolling through Home — the scroll is
   the pitch; capture from the published preview, check every transition
   frame by frame before submitting
 
@@ -75,3 +80,10 @@ Free, as-is. Check out [Ignite Bright](https://www.framer.com/%40ignitebright/) 
   has none on submission day.
 - Name-collision check (formal) is a submission-day step
   (SUBMISSION_CHECKLIST).
+- If the earlier "Kinetic Motion" listing is still on hold, edit that
+  listing (rename it to Swerve, replace the gallery, OG image and
+  description) rather than creating a second one, and ask
+  creators@framer.com what was reported (MODERATION_REVIEW_2026-12-12).
+- Two voice-over clips still say "Kinetic" (`vo-01`, `vo-14`). They are
+  left out of `walkthrough-vo.mp4` until they are re-recorded
+  (`marketplace/walkthrough-voiceover.md`).

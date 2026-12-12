@@ -1,6 +1,6 @@
-# Kinetic as an Agent Template
+# Swerve as an Agent Template
 
-Kinetic follows Framer's "How to create an Agent template" guide and the
+Swerve follows Framer's "How to create an Agent template" guide and the
 Agent Template Kit plugin's checks. Buyers who remix it get four skills
 and a reference page. Together they let Framer's agent build new pages
 that match the template, calm the motion, and check a site before launch.
@@ -15,9 +15,9 @@ recommends.
 
 | Command | Description (as saved) | Covers |
 |---|---|---|
-| `/design-system` | Build or restyle pages, sections and components with Kinetic's styles, parts and motion. | Site layout template; section padding (80/48 desktop, 64/32 tablet, 48/20 phone); Content max width 1344px; colors by role, Accent once per view; a text style for every role; all ten components and when to use each; the seven Motion/ patterns with their default settings; what to protect; what "done" means |
+| `/design-system` | Build or restyle pages, sections and components with Swerve's styles, parts and motion. | Site layout template; section padding (80/48 desktop, 64/32 tablet, 48/20 phone); Content max width 1344px; colors by role, Accent once per view; a text style for every role; all ten components and when to use each; the seven Motion/ patterns with their default settings; what to protect; what "done" means |
 | `/add-project` | Add or rewrite a Projects CMS case study in Arlo's voice, with every field filled. | Every Projects CMS field, the Film/Brand/Digital categories, keeping three Featured, Arlo's voice, no real brands or stock |
-| `/tone-it-down` | Calm Kinetic's motion site-wide by a factor; keeps sticky stacks and reveals. | Scroll Speed toward 100, transform offsets, ticker speed and band skew, and reveal offsets, all scaled by one factor (default 0.5); keeps Sticky Stack, Reveal and the gallery's travel; matches Start Here's "Toning it down" section |
+| `/tone-it-down` | Calm Swerve's motion site-wide by a factor; keeps sticky stacks and reveals. | Scroll Speed toward 100, transform offsets, ticker speed and band skew, and reveal offsets, all scaled by one factor (default 0.5); keeps Sticky Stack, Reveal and the gallery's travel; matches Start Here's "Toning it down" section |
 | `/launch-check` | Pre-launch audit: SEO, alt text, styles, links, form, breakpoints, reduced motion. | Layout template on every page; titles, descriptions, social image, alt text; no raw colors or inline type; unused assets; links, mailto/tel; form destination and success state; three breakpoints; reduced motion. Reports passed / fixed / needs the user |
 
 The project is the source of truth. `docs/skills/` holds copies of the
@@ -75,7 +75,7 @@ If you change a style, component or pattern, update this page and the
   text styles in a folder named "Text", sections with real names (no
   Frame or Stack), a design system page, components for repeated parts,
   and skills with a name and a description of 100 characters or fewer.
-  Kinetic passes each check.
+  Swerve passes each check.
 - **Framer's guide checklist:** styles and components cover the
   template; every page uses the layout template; the design system page
   is complete; each skill has a clear name, description and command;
@@ -83,7 +83,7 @@ If you change a style, component or pattern, update this page and the
   marked in the composer's Agent tab. The last three are Cory's.
 - **Listings that pass:** agent templates on the Marketplace list their
   skills as `/command: what it does` under a heading such as "Ready for
-  the Agent", and show a walkthrough video. Kinetic's listing follows
+  the Agent", and show a walkthrough video. Swerve's listing follows
   that pattern.
 - **General template rules that still apply:** a custom 404, a title and
   description on every page, alt text, no lorem ipsum, accurate preview
