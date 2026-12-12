@@ -316,6 +316,8 @@ contradicts it; never let an unevidenced call harden into lore.
     "Swerve — Motion Portfolio". All four skills, page metadata, Start
     Here, the Design System page, the footer, and Privacy/Terms say
     Swerve.
-  - **Still open.** `vo-01` and `vo-14` say "Kinetic" and need
-    re-recording; until then the narrated cut leaves them out. The
-    repository keeps its `kinetic-framer` name.
+  - **Narration.** `vo-01` and `vo-14` said "Kinetic". Each is trimmed
+    at the pause after the name (`vo-01-cut`, `vo-14-cut`), so the title
+    and end cards still have narration while showing "Swerve".
+    Re-recording them is optional.
+  - The repository keeps its `kinetic-framer` name.

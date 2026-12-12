@@ -5,9 +5,12 @@
 > `walkthrough-vo.mp4`. The mix raises `vo-03` by 5 dB (`volume=5dB`) to
 > match the other clips' loudness.
 >
-> **To re-record:** `vo-01` and `vo-14` still say "Kinetic", so the current
-> mix leaves them out and the title and end cards play silent. Record both
-> again with the new lines in cues 1 and 14 below, then re-run the mix.
+> **Cues 1 and 14 are trimmed.** The original `vo-01` and `vo-14` say
+> "Kinetic". The mix uses `vo-01-cut.wav` ("A motion portfolio built for
+> Framer's agent.") and `vo-14-cut.wav` ("Remix it, then ask the agent for
+> the page you're missing."), cut at the natural pause after the name. The
+> card on screen shows "Swerve" both times. Re-recording both with the full
+> lines below is optional; if you do, use them in place of the cuts.
 
 This is the narration for `marketplace/walkthrough.mp4` (1:50, 1920×1080, no audio).
 Read it in order, one cue at a time. Each cue has a start time and a hard end

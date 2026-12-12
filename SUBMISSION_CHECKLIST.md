@@ -114,10 +114,10 @@ Preview: https://right-ocelot-077180.framer.app
   Captioned tour of Home's motion patterns and the Design System page,
   then the four skills, how to use them, /tone-it-down and Start Here.
   Source: `marketplace/walkthrough-src/`.
-- ⚠️ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (1:50, AAC
-  192k). Rebuilt 2026-12-12 on the Swerve video from clips 2–13 only;
-  `vo-01` and `vo-14` say "Kinetic" and are left out until re-recorded.
-  Originally built from the 14 clips in `marketplace/vo/` and timed to
+- ✅ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (1:50, AAC
+  192k). Rebuilt 2026-12-12 on the Swerve video. `vo-01` and `vo-14` said
+  "Kinetic", so the mix uses `vo-01-cut` and `vo-14-cut`, trimmed at the
+  pause after the name (D30). Built from the 14 clips in `marketplace/vo/` and timed to
   `walkthrough-voiceover.md`. Every clip fits its cue window, none starts
   with silence, all are 48 kHz mono, and the mix peaks at −0.3 dBFS.
   `vo-03` was 5 dB quieter than the rest (−21.7 LUFS) and is raised 5 dB
@@ -155,9 +155,9 @@ Preview: https://right-ocelot-077180.framer.app
   "Free, as-is." with no promo line.
 - ✅ Listing says all imagery is AI-generated for the template, and that
   it was built and published on Framer's free plan.
-- 🔲 **Re-record `vo-01` and `vo-14`** with the new lines
-  (`walkthrough-voiceover.md`), then re-run the mix. Until then the
-  narrated cut plays the title and end cards silent.
+- ✅ Narration no longer says "Kinetic": cues 1 and 14 are trimmed to
+  drop the name. Optional: re-record both with "Swerve"
+  (`walkthrough-voiceover.md`).
 - 🔲 Email creators@framer.com and ask what was reported on the "Kinetic
   Motion" listing before resubmitting.
 - 🔲 If that listing is on hold, **edit it** (new name, gallery, OG,
