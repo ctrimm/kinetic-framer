@@ -1,4 +1,4 @@
-# Submission Checklist — Kinetic
+# Submission Checklist — Swerve
 
 ✅ = done and verified. 🔲 = not done. ⚠️ = partly verified, see note.
 Nothing gets ticked on someone's say-so: the published preview is the
@@ -8,10 +8,11 @@ Preview: https://right-ocelot-077180.framer.app
 
 **Name & spec**
 
-- 🔲 **Name-collision check (formal):** "Kinetic" searched on the
-  Marketplace as a template, component, vector set, and plugin name.
-  Fallbacks if taken: Scrollcraft, Motionfolio, Parallax Studio
-  (DECISION_LOG D3).
+- ⚠️ **Name-collision check:** "Kinetic" was taken, so the template is
+  now **Swerve** (D30). The `swerve` Marketplace slug was free and a web
+  search found no template called Swerve (2026-12-12). **Re-check on
+  submission day** in the Marketplace search (templates, components,
+  vectors, plugins); it can't be searched from here.
 - ✅ **Tooling reality check recorded:** built with Framer tools (Framer
   MCP) directly in the project on 2026-11-30, not the repo-only path.
 
@@ -41,7 +42,7 @@ Preview: https://right-ocelot-077180.framer.app
   state, and Cory confirmed the "QA test (Kinetic build)" enquiry arrived
   (2026-11-30).
 - ✅ Every link resolves (14/14); no empty CMS entries; no scratch pages;
-  project titled "Kinetic — Motion Portfolio".
+  project titled "Swerve — Motion Portfolio" (renamed 2026-12-12, D30).
 - ⚠️ H1 / landmark / contrast floor per gate 9: passes. **GoReview audit
   not run** (needs the Framer editor UI).
 - 🔲 Stranger test: preview clicked through logged-out, every page +
@@ -50,12 +51,14 @@ Preview: https://right-ocelot-077180.framer.app
 **Gallery & listing**
 
 - ✅ Gallery media in `marketplace/` captured from the published preview
-  (`00`–`05` + `demo.mp4`, 20.5s; all re-captured 2026-12-11 after D25/D26), free-plan badge hidden in capture only
+  (`00`–`05` + `demo.mp4`, 22s; all re-captured 2026-12-12 with the amber accent, D30), free-plan badge hidden in capture only
   (D22); video checked at sampled frames, not frame by frame.
 - ✅ OG image + favicon set present in `marketplace/` and set in the
   Framer project (favicon, Apple touch icon, social image). OG image
   replaced 2026-12-11: it now calls out the Agent Template (D27).
-- ✅ Listing copy within limits: name "Kinetic" 7 chars (limit 20),
+  Regenerated 2026-12-12 for Swerve and amber, and re-set in the project;
+  the live `og:image` checked (D30).
+- ✅ Listing copy within limits: name "Swerve" 6 chars (limit 20),
   byline "Agent-ready motion portfolio" 28 chars (limit 34), price Free.
 - 🔲 Every listing claim re-checked against the shipped template on
   submission day, especially "no code components" (true at build: none
@@ -85,7 +88,8 @@ Preview: https://right-ocelot-077180.framer.app
   200, no horizontal overflow at 1280 / 390.
 - ✅ Four skills saved in the project (Settings › Skills), on-demand:
   `design-system`, `add-project`, `tone-it-down`, `launch-check`. Each
-  description is 100 characters or fewer (the Kit plugin's limit). Asset
+  description is 77–88 characters (the Kit plugin's limit is 100;
+  shortened 2026-12-12 to leave margin). Asset
   links resolve. Copies in `docs/skills/`.
 - ✅ `/launch-check` run by hand against the live site (2026-12-11): the
   project page title was missing (now "{Title} — Arlo"), and three
@@ -111,7 +115,9 @@ Preview: https://right-ocelot-077180.framer.app
   then the four skills, how to use them, /tone-it-down and Start Here.
   Source: `marketplace/walkthrough-src/`.
 - ✅ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (1:50, AAC
-  192k). Built from the 14 clips in `marketplace/vo/` and timed to
+  192k). Rebuilt 2026-12-12 on the Swerve video. `vo-01` and `vo-14` said
+  "Kinetic", so the mix uses `vo-01-cut` and `vo-14-cut`, trimmed at the
+  pause after the name (D30). Built from the 14 clips in `marketplace/vo/` and timed to
   `walkthrough-voiceover.md`. Every clip fits its cue window, none starts
   with silence, all are 48 kHz mono, and the mix peaks at −0.3 dBFS.
   `vo-03` was 5 dB quieter than the rest (−21.7 LUFS) and is raised 5 dB
@@ -135,8 +141,26 @@ Preview: https://right-ocelot-077180.framer.app
 - 🔲 Run GoReview; fix anything it flags.
 - 🔲 Scroll the published preview end to end, phone + desktop.
 - 🔲 Creator → New Template submission (Free).
-- 🔲 Add live Kinetic URLs to the cross-reference slots in the other
-  catalog listings / Start Here pages (Start Here's "More from Ignite
-  Bright" cards are named slots with no links yet).
-- 🔲 Optional: Community feed post announcing Kinetic, leading with the
+- 🔲 Optional: Community feed post announcing Swerve, leading with the
   demo video.
+
+**Rebrand and resubmission (D30, MODERATION_REVIEW_2026-12-12)**
+
+- ✅ Renamed to Swerve across the project: title, all four skills, page
+  metadata, Start Here, the Design System page, footer, Privacy, Terms.
+  No "Kinetic" left in the project tree (checked 2026-12-12).
+- ✅ Accent changed to amber `#F2A93B`; link styles and form focus
+  borders follow it; the Submit Button error state is red. Published.
+- ✅ Start Here's "More from Ignite Bright" block removed; listing ends at
+  "Free, as-is." with no promo line.
+- ✅ Listing says all imagery is AI-generated for the template, and that
+  it was built and published on Framer's free plan.
+- ✅ Narration no longer says "Kinetic": cues 1 and 14 are trimmed to
+  drop the name. Optional: re-record both with "Swerve"
+  (`walkthrough-voiceover.md`).
+- 🔲 Email creators@framer.com and ask what was reported on the "Kinetic
+  Motion" listing before resubmitting.
+- 🔲 If that listing is on hold, **edit it** (new name, gallery, OG,
+  description) instead of creating a second listing.
+- 🔲 Stranger test, GoReview, a remix test in a second account, a real
+  phone pass, and the agent tests above, all still open.

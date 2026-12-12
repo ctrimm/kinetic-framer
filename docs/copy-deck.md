@@ -1,4 +1,4 @@
-# Copy deck — Kinetic (as built)
+# Copy deck — Swerve (as built)
 
 Final copy for the pages built after Home. Home, Work, Project, Studio and
 Contact copy lives in the Framer project; project copy is in
@@ -7,8 +7,8 @@ Contact copy lives in the Framer project; project copy is in
 ## Start Here (`/start-here`)
 
 **Label:** Start here
-**H1:** How Kinetic moves.
-**Intro:** Kinetic is a portfolio where scrolling is the demo. Every effect
+**H1:** How Swerve moves.
+**Intro:** Swerve is a portfolio where scrolling is the demo. Every effect
 is built with Framer’s own tools (Scroll Speed, Scroll Transforms, Sticky,
 Ticker and Appear effects), so you can select any layer, see why it moves,
 and change it in the right-hand panel. No code components, nothing hidden.
@@ -51,13 +51,6 @@ Desktop (1200), tablet (810) and phone (390). Parallax is gentler on
 smaller screens, the stacking cards get shorter, and every two-column split
 becomes a single column.
 
-### More from Ignite Bright
-- Waymark: free link-in-bio template, ten styles. *(link added on publish)*
-- Snowdrift: realistic snow component (free). *(link added on publish)*
-- Pip: a tiny pet that lives on your website (free). *(link added on publish)*
-- Turnaround: before & after gallery component. *(link added on publish)*
-- Nocturne: fine-dining template. *(link added on publish)*
-
 ## 404
 
 **H1:** Lost the thread.
@@ -70,7 +63,7 @@ becomes a single column.
 **H1:** Privacy
 **Updated:** 30 November 2026
 
-This template’s demo studio, Arlo, is fictional. If you use Kinetic for a
+This template’s demo studio, Arlo, is fictional. If you use Swerve for a
 real site, replace this page with a policy that describes what your site
 actually does.
 
@@ -95,7 +88,7 @@ days.
 **H1:** Terms
 **Updated:** 30 November 2026
 
-This template’s demo studio, Arlo, is fictional. If you use Kinetic for a
+This template’s demo studio, Arlo, is fictional. If you use Swerve for a
 real site, replace these terms with your own.
 
 **Using this site.** You may browse and share links to this site. Please

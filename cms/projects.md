@@ -1,6 +1,6 @@
 # CMS — Projects collection (schema + seed content)
 
-This file and the live Framer collection ("Projects" in *Kinetic — Motion
+This file and the live Framer collection ("Projects" in *Swerve — Motion
 Portfolio*) match field for field (AGENT_INSTRUCTIONS §5). Update this
 file in the same PR as any live change. CSV-ready version:
 `cms/projects.csv`.

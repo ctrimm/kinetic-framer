@@ -1,4 +1,4 @@
-# Launch check — Kinetic
+# Launch check — Swerve
 
 Use this before the user publishes or connects a domain. Check every item, fix what you safely can, and report the rest as a list: passed, fixed, needs the user.
 

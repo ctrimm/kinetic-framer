@@ -1,12 +1,12 @@
-# Kinetic — a portfolio that moves
+# Swerve — a portfolio that moves
 
 A **free** Framer template for creative studios and videographers, built
 around motion: layered parallax, sticky-stacking case studies, a
 horizontal-scroll gallery, and scroll-linked reveals throughout. Scrolling
 the demo *is* the demo.
 
-Kinetic is also an **Agent Template** with four skills: `/design-system`
-builds new pages from Kinetic's own layout template, styles, components
+Swerve is also an **Agent Template** with four skills: `/design-system`
+builds new pages from Swerve's own layout template, styles, components
 and motion patterns; `/add-project` writes case studies into the CMS in
 the studio's voice; `/tone-it-down` calms the motion site-wide by a
 factor; `/launch-check` audits the site before launch. A **Design
@@ -17,7 +17,7 @@ each motion pattern. See `docs/agent-template.md`.
 
 Most free Framer portfolios are static grids with a fade-in. Studios whose
 work is film, animation, and interactive get judged on movement — a template
-that sits still undersells exactly the people it is for. Kinetic makes the
+that sits still undersells exactly the people it is for. Swerve makes the
 page itself the proof of craft, using only Framer's native motion tools
 (scroll speed, scroll transforms, sticky, tickers, appear effects), so
 anyone who remixes it can open a layer, see why it moves, and retime it.
@@ -60,7 +60,7 @@ project imagery. No real brands, no real people, nothing to license.
 
 ## Status
 
-Built 2026-11-30 in Framer via the Framer MCP: project **Kinetic — Motion
+Built 2026-11-30 in Framer via the Framer MCP: project **Swerve — Motion
 Portfolio**, preview published at https://right-ocelot-077180.framer.app.
 All 10 pages (incl. Design System), 6-item CMS, 11 components, 4 agent skills, desktop / tablet / phone. QA evidence:
 `docs/qa-report.md`; what's still open: `SUBMISSION_CHECKLIST.md`.

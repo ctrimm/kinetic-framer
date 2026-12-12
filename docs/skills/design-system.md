@@ -1,4 +1,4 @@
-# Design system — Kinetic
+# Design system — Swerve
 
 Use this whenever you build or change a page, section or component in this project. The reference is the [Design System](framer://page/gFI7mDxpm) page: every color, text style, component and motion pattern is on it with a note on when to use it. Look at it before you start and copy from it.
 

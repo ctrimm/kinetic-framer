@@ -1,8 +1,11 @@
-# Kinetic walkthrough: voice-over script
+# Swerve walkthrough: voice-over script
 
-> **Status:** narrated and mixed (2026-12-11). The clips are in `vo/`, and the
-> result is `walkthrough-vo.mp4`. The mix raises `vo-03` by 5 dB
-> (`volume=5dB`) to match the other clips' loudness.
+> **Status:** narrated and mixed (2026-12-11), rebuilt for the Swerve
+> rename (2026-12-12, D30), and re-recorded the same day: cues 1 and 14
+> now say the full Swerve lines below (the trimmed `vo-01-cut.wav` /
+> `vo-14-cut.wav` are gone), and `vo-03` was re-recorded at matching
+> loudness, so the mix needs no per-clip gain. The clips are in `vo/`,
+> and the result is `walkthrough-vo.mp4` (110.0 s, about −17 LUFS).
 
 This is the narration for `marketplace/walkthrough.mp4` (1:50, 1920×1080, no audio).
 Read it in order, one cue at a time. Each cue has a start time and a hard end
@@ -24,7 +27,7 @@ time, so it lands on the picture it describes.
 
 | Write | Say |
 |---|---|
-| Kinetic | kih-NET-ik |
+| Swerve | SWURV (one syllable) |
 | Framer | FRAY-mer |
 | `/design-system` | "slash design system" (cue 9 drops the slash) |
 | `/tone-it-down 0.5` | "tone it down, point five" |
@@ -36,7 +39,7 @@ Times are minutes:seconds from the start of the video.
 
 | # | Start | End | On screen | Narration |
 |---|---|---|---|---|
-| 1 | 0:00.3 | 0:04.3 | Title card | This is Kinetic: a motion portfolio built for Framer's agent. |
+| 1 | 0:00.3 | 0:04.3 | Title card | This is Swerve: a motion portfolio built for Framer's agent. |
 | 2 | 0:05.0 | 0:19.5 | Home page scrolling | Remix it and you get a complete studio site. Every effect is native Framer, with no code. And each moving section is a named pattern — Parallax Hero, Marquee, Sticky Stack — so you, and the agent, can find it and reuse it. |
 | 3 | 0:20.3 | 0:24.3 | "Step 1" card | Step one: open the Design System page. |
 | 4 | 0:25.0 | 0:32.8 | Design System page header, then color styles | It's the reference for you, and for the agent. Nine color styles, each named by its role… |
@@ -49,7 +52,7 @@ Times are minutes:seconds from the start of the video.
 | 11 | 1:20.3 | 1:29.8 | "How to use them" card | Step three. Open the agent chat, type a slash, then say what you need: a careers page, a new project, or a check before you publish. |
 | 12 | 1:30.3 | 1:35.8 | "/tone-it-down 0.5" card | Too much movement? Tone it down, point five, halves it everywhere. |
 | 13 | 1:36.3 | 1:44.8 | Start Here page | Start Here maps every pattern, and shows you the same steps by hand if you'd rather do it yourself. |
-| 14 | 1:45.3 | 1:49.6 | End card | Kinetic. Remix it, then ask the agent for the page you're missing. |
+| 14 | 1:45.3 | 1:49.6 | End card | Swerve. Remix it, then ask the agent for the page you're missing. |
 
 ## Audio to deliver
 

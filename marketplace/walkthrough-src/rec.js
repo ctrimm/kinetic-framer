@@ -2,7 +2,7 @@ const {chromium}=require('playwright');const fs=require('fs');
 const BASE='https://right-ocelot-077180.framer.app';
 // keyframes: [seconds, scrollY, caption|null]
 const SEGS={
- home:{path:'/',kf:[[0,0,'Remix Kinetic and you get a full studio portfolio. Every effect is native Framer: no code.'],[2.5,0,null],[7,1500,'Each moving section is a named pattern: Motion/Parallax Hero, Motion/Marquee, Motion/Sticky Stack…'],[13,3400,null],[15.5,3400,null]]},
+ home:{path:'/',kf:[[0,0,'Remix Swerve and you get a full studio portfolio. Every effect is native Framer: no code.'],[2.5,0,null],[7,1500,'Each moving section is a named pattern: Motion/Parallax Hero, Motion/Marquee, Motion/Sticky Stack…'],[13,3400,null],[15.5,3400,null]]},
  ds:{path:'/design-system',kf:[
   [0,0,'The Design System page: the reference for you and for the agent.'],[2.5,0,null],
   [4.5,600,'Nine color styles, each named by role.'],[7,600,null],
@@ -25,7 +25,7 @@ await p.goto(BASE+S.path+'?v='+Date.now(),{waitUntil:'networkidle'});
 const H=await p.evaluate(()=>document.documentElement.scrollHeight);
 for(let y=0;y<H;y+=500){await p.evaluate(y=>scrollTo(0,y),y);await p.waitForTimeout(60)}
 await p.evaluate(y=>scrollTo(0,y),S.kf[0][1]);await p.waitForTimeout(2500);
-await p.evaluate(()=>{const c=document.createElement('div');c.id='cap';c.style.cssText='position:fixed;left:48px;bottom:44px;z-index:2147483647;max-width:1100px;padding:16px 24px 16px 46px;border-radius:14px;background:rgba(16,16,20,.88);backdrop-filter:blur(12px);border:1px solid rgba(242,240,234,.18);color:#F2F0EA;font:500 25px/1.35 Inter,system-ui,sans-serif;letter-spacing:-.005em;transition:opacity .35s;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.45)';const d=document.createElement('i');d.style.cssText='position:absolute;left:22px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#FF5A26';c.appendChild(d);const t=document.createElement('span');c.appendChild(t);document.body.appendChild(c)});
+await p.evaluate(()=>{const c=document.createElement('div');c.id='cap';c.style.cssText='position:fixed;left:48px;bottom:44px;z-index:2147483647;max-width:1100px;padding:16px 24px 16px 46px;border-radius:14px;background:rgba(16,16,20,.88);backdrop-filter:blur(12px);border:1px solid rgba(242,240,234,.18);color:#F2F0EA;font:500 25px/1.35 Inter,system-ui,sans-serif;letter-spacing:-.005em;transition:opacity .35s;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.45)';const d=document.createElement('i');d.style.cssText='position:absolute;left:22px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#F2A93B';c.appendChild(d);const t=document.createElement('span');c.appendChild(t);document.body.appendChild(c)});
 const start=(Date.now()-t0)/1000;
 await p.evaluate(kf=>new Promise(res=>{const cap=document.getElementById('cap');const txt=cap.querySelector('span');let last=-1;
  const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;const T=performance.now();

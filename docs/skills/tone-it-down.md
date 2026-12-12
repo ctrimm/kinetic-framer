@@ -1,6 +1,6 @@
-# Tone it down — Kinetic
+# Tone it down — Swerve
 
-Use this when the user wants Kinetic calmer, subtler or less busy. It is the agent version of the "Toning it down" section on the [Start Here](framer://page/NRt6B9bJW) page; follow the same rules.
+Use this when the user wants Swerve calmer, subtler or less busy. It is the agent version of the "Toning it down" section on the [Start Here](framer://page/NRt6B9bJW) page; follow the same rules.
 
 ## Ask first
 - Ask for a factor if the user didn't give one. Default to 0.5 (half as much movement). 0 means still.

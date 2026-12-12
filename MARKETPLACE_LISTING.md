@@ -1,11 +1,16 @@
-# Marketplace Listing — Kinetic (paste-ready)
+# Marketplace Listing — Swerve (paste-ready)
 
 Submit at: Framer Marketplace → Creator → New Template. **Free.**
 Every claim below must match the template as actually built before
 submission (SUBMISSION_CHECKLIST).
 
 **Name**
-Kinetic
+Swerve
+
+(Renamed from "Kinetic", which another Marketplace template already uses;
+see DECISION_LOG D30. "swerve" was free as a Marketplace slug and no template
+named Swerve turned up in a web search on 2026-12-12. Re-check on
+submission day.)
 
 **Byline**
 Agent-ready motion portfolio
@@ -18,63 +23,33 @@ the walkthrough video (SUBMISSION_CHECKLIST, Agent Template).
 **Price:** **Free.**
 
 **Description**
-Most portfolios sit still. Kinetic moves. And now it builds with you.
+(1,890 characters; limit 2,000.)
 
-Kinetic is a portfolio template for creative studios, filmmakers, and
-motion designers where the page itself is the proof of craft. Scroll it
-and it answers: a hero built from three layers travelling at three
-speeds, case studies that stack and slide over each other as you go, a
-gallery that runs sideways while its images drift inside their frames,
-and a closing call-to-action the size of a billboard.
+Most portfolios sit still. Swerve moves. And now it builds with you.
 
-Every effect is built with Framer's own motion tools — scroll speed,
-scroll transforms, sticky stacking, tickers, and in-view reveals. No code
-components and no black boxes: open any layer and you can see why it
-moves, retime it, or switch it off. A full Start Here page maps every
-motion pattern in the template and shows you how to tone it down.
+Swerve is a portfolio template for creative studios, filmmakers and motion designers, where the page itself is the proof of craft. A hero in three layers moving at three speeds, case studies that stack as you scroll, a gallery that runs sideways, and a closing call to action the size of a billboard.
+
+Every effect uses Framer's own motion tools: scroll speed, scroll transforms, sticky stacking, tickers and reveals. No code components and no black boxes. Open any layer to retime it or switch it off. A Start Here page maps every motion pattern and shows how to tone it down.
 
 Ready for the Framer Agent
-Kinetic is an Agent Template. Its styles, components and seven named
-motion patterns are laid out on a Design System page, and four skills
-teach Framer's agent to work the way the template does:
-• /design-system — build any new page or section (careers, pricing, a
-  new case study layout) from Kinetic's own layout template, styles,
-  components and motion patterns, so it looks like it was always there
-• /add-project — write a new case study into the CMS in the studio's
-  voice, with every field and image filled
-• /tone-it-down — make the motion calmer across the whole site by a
-  factor you choose, keeping the sticky stacks and reveals
-• /launch-check — a pre-launch audit: page titles and descriptions,
-  alt text, styles, the contact form, links, all three breakpoints and
-  reduced motion
-The skills come with your remix and work on Framer's free plan.
+Swerve is an Agent Template. A Design System page lays out its styles, components and seven motion patterns, and four skills teach Framer's agent to use them:
+
+• /design-system: build any new page or section from Swerve's own styles, components and motion
+• /add-project: write a new case study into the CMS in the studio's voice
+• /tone-it-down: calm the motion across the whole site by a factor you choose
+• /launch-check: audit titles, alt text, styles, the form, links, breakpoints and reduced motion before launch
 
 Inside:
-• Home — parallax hero, services marquee, stacking featured work,
-  horizontal-scroll gallery, testimonials, oversized closing CTA
-• Work — a CMS index, and project pages with parallax heroes and sticky
-  project facts
-• Studio and Contact pages, a working contact form, and finished
-  Privacy and Terms pages
-• One CMS collection drives the index, the home page, and every project
-  page — edit a project once and it updates everywhere
-• Agent-ready: four skills and a Design System page with every color,
-  text style, component and motion pattern, each with a live example
-• Reusable components: Section Header, Project Card, Feature Card,
-  Testimonial, Stat, Numbered Point, Process Step, Fact, Button, Nav
-• Desktop, tablet, and phone layouts, with parallax distances tuned per
-  breakpoint so small screens stay calm and readable
+• Home: parallax hero, marquee, stacking work, sideways gallery, testimonials, closing CTA
+• Work: a CMS index, plus project pages with parallax heroes and sticky facts
+• Studio, Contact with a working form, Privacy and Terms
+• One CMS collection drives the index, the home page and every project page
+• Reusable components: Section Header, Project Card, Feature Card, Testimonial, Stat, Button, Nav and more
+• Desktop, tablet and phone layouts, with motion tuned per breakpoint
 
-The demo studio and all six projects are fictional, with imagery made
-for this template — remix it and replace them with your own work in
-minutes.
+The demo studio and its six projects are fictional, and all imagery is AI-generated for this template. Remix it and swap in your own work in minutes. Built and published on Framer's free plan.
 
-Free, as-is. More from Ignite Bright:
-• Waymark — free link-in-bio template, ten styles
-• Snowdrift — realistic snow component (free)
-• Pip — a tiny pet that lives on your website (free)
-• Turnaround — before & after gallery component ($18)
-• Nocturne — fine-dining template ($59)
+Free, as-is.
 
 **Categories:** Templates / Portfolio (pick the closest live options at submission)
 
@@ -91,7 +66,7 @@ Free, as-is. More from Ignite Bright:
 - `walkthrough-vo.mp4` + `walkthrough-cover.png`: the narrated Agent
   Template walkthrough video (1:50) and its custom cover. `walkthrough.mp4`
   is the silent cut it's built from.
-- `demo.mp4`: ~20 seconds of pure scrolling through Home — the scroll is
+- `demo.mp4`: ~22 seconds of pure scrolling through Home — the scroll is
   the pitch; capture from the published preview, check every transition
   frame by frame before submitting
 
@@ -105,3 +80,9 @@ Free, as-is. More from Ignite Bright:
   has none on submission day.
 - Name-collision check (formal) is a submission-day step
   (SUBMISSION_CHECKLIST).
+- If the earlier "Kinetic Motion" listing is still on hold, edit that
+  listing (rename it to Swerve, replace the gallery, OG image and
+  description) rather than creating a second one, and ask
+  creators@framer.com what was reported (MODERATION_REVIEW_2026-12-12).
+- Listen to `walkthrough-vo.mp4` once end to end. Cues 1 and 14 are
+  trimmed to drop the old name (`marketplace/walkthrough-voiceover.md`).
