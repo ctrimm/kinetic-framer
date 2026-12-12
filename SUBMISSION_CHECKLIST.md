@@ -114,14 +114,15 @@ Preview: https://right-ocelot-077180.framer.app
   Captioned tour of Home's motion patterns and the Design System page,
   then the four skills, how to use them, /tone-it-down and Start Here.
   Source: `marketplace/walkthrough-src/`.
-- ✅ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (1:50, AAC
-  192k). Rebuilt 2026-12-12 on the Swerve video. `vo-01` and `vo-14` said
-  "Kinetic", so the mix uses `vo-01-cut` and `vo-14-cut`, trimmed at the
-  pause after the name (D30). Built from the 14 clips in `marketplace/vo/` and timed to
-  `walkthrough-voiceover.md`. Every clip fits its cue window, none starts
-  with silence, all are 48 kHz mono, and the mix peaks at −0.3 dBFS.
-  `vo-03` was 5 dB quieter than the rest (−21.7 LUFS) and is raised 5 dB
-  in the mix only. **Attach `walkthrough-vo.mp4`**, not the silent
+- ✅ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (final,
+  2026-12-12; D31). It is the Swerve walkthrough (its picture is
+  identical to `walkthrough.mp4`) with all 14 clips from
+  `marketplace/vo/`, timed to `walkthrough-voiceover.md`. Cues 1 and 14
+  say "Swerve" (re-recorded), and `vo-03` was re-recorded, so no clip
+  needs extra gain. Checked: every clip fits its cue window, starts on
+  its first word, and is 48 kHz mono at −16.3 to −17.3 LUFS. Each line
+  starts on its cue (to the 10 ms), the mix is −17.0 LUFS with a −3.4 dBFS
+  peak, and it runs 1:50. **Attach `walkthrough-vo.mp4`**, not the silent
   `walkthrough.mp4`.
 - 🔲 Watch `walkthrough-vo.mp4` once end to end (Cory) and check that each
   line lands on its picture.
@@ -155,9 +156,8 @@ Preview: https://right-ocelot-077180.framer.app
   "Free, as-is." with no promo line.
 - ✅ Listing says all imagery is AI-generated for the template, and that
   it was built and published on Framer's free plan.
-- ✅ Narration no longer says "Kinetic": cues 1 and 14 are trimmed to
-  drop the name. Optional: re-record both with "Swerve"
-  (`walkthrough-voiceover.md`).
+- ✅ Narration says "Swerve": cues 1 and 14 re-recorded with the full
+  lines (D31).
 - 🔲 Email creators@framer.com and ask what was reported on the "Kinetic
   Motion" listing before resubmitting.
 - 🔲 If that listing is on hold, **edit it** (new name, gallery, OG,

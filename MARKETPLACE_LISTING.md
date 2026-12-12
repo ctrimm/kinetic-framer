@@ -84,5 +84,4 @@ Free, as-is.
   listing (rename it to Swerve, replace the gallery, OG image and
   description) rather than creating a second one, and ask
   creators@framer.com what was reported (MODERATION_REVIEW_2026-12-12).
-- Listen to `walkthrough-vo.mp4` once end to end. Cues 1 and 14 are
-  trimmed to drop the old name (`marketplace/walkthrough-voiceover.md`).
+- Listen to `walkthrough-vo.mp4` once end to end before attaching it.

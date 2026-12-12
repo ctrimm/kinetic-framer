@@ -321,3 +321,11 @@ contradicts it; never let an unevidenced call harden into lore.
     and end cards still have narration while showing "Swerve".
     Re-recording them is optional.
   - The repository keeps its `kinetic-framer` name.
+- **D31 — Final narrated walkthrough (2026-12-12).**
+  - Cory re-recorded `vo-01` and `vo-14` with the full Swerve lines, and
+    `vo-03` at matching loudness. The trimmed `-cut` clips from D30 are
+    gone, and so is the mix's 5 dB lift on `vo-03`.
+  - `marketplace/walkthrough-vo.mp4` is the final video: the Swerve
+    walkthrough picture with all 14 clips. Checked: every clip fits its
+    cue window, every line starts on its cue, and the mix is −17.0 LUFS
+    with a −3.4 dBFS peak.
