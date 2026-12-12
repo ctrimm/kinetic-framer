@@ -1,7 +1,10 @@
 # Submission Checklist — Kinetic
 
-✅ = done and verified. 🔲 = not done. Nothing gets ticked on someone's
-say-so — the published preview is the evidence.
+✅ = done and verified. 🔲 = not done. ⚠️ = partly verified, see note.
+Nothing gets ticked on someone's say-so: the published preview is the
+evidence. Full evidence: `docs/qa-report.md`.
+
+Preview: https://right-ocelot-077180.framer.app
 
 **Name & spec**
 
@@ -9,56 +12,131 @@ say-so — the published preview is the evidence.
   Marketplace as a template, component, vector set, and plugin name.
   Fallbacks if taken: Scrollcraft, Motionfolio, Parallax Studio
   (DECISION_LOG D3).
-- 🔲 **Tooling reality check recorded:** whether the build session had
-  Framer tools and built in the project, or took the repo-side prep
-  path (AGENT_INSTRUCTIONS §2) — stated plainly in the build PR.
+- ✅ **Tooling reality check recorded:** built with Framer tools (Framer
+  MCP) directly in the project on 2026-11-30, not the repo-only path.
 
 **Motion system (AGENT_INSTRUCTIONS §3, §6)**
 
-- 🔲 All 7 signature patterns present in the published preview:
-  layered parallax hero, marquee, sticky-stacking work, horizontal
-  gallery with inner-image parallax, parallax split sections, reveal
-  system, closing CTA — with screen evidence per pattern.
-- 🔲 Breakpoint budgets hold at desktop / 810 / 390: no horizontal
-  scroll, no escaping layers, distances halved / quartered per §3.1.
-- 🔲 Stacking follows CMS Featured + order with no page edits (gate 4).
-- 🔲 Motion-off duplicate page reads complete and ordered (gate 8).
-- 🔲 Phone preview scrolls without visible jank; ≤6 moving layers per
-  viewport outside the hero; images web-sized (gate 7).
+- ✅ All 7 signature patterns present in the published preview, with
+  screen evidence (`marketplace/00`–`05`, `demo.mp4`; measurements in
+  the QA report).
+- ✅ Breakpoint budgets hold at desktop / 810 / 390: zero horizontal
+  overflow on 9 routes × 3 widths; speeds scaled ½ / ¼ toward 100 (D18).
+- ✅ Stacking follows CMS Featured + order with no page edits (gate 4,
+  reorder test on the live preview, reverted).
+- ✅ Motion-off check reads complete and ordered (gate 8, run on the
+  live page instead of a duplicate; see D21).
+- ⚠️ ≤6 moving layers per viewport outside the hero, and images
+  web-sized: yes. **Phone jank not tested on a real device.**
 
 **Pages, CMS & hygiene (§4, §5, §7)**
 
-- 🔲 Pages complete: Home, Work, Project (CMS template), Studio,
-  Contact, Start Here, custom 404, Privacy, Terms.
-- 🔲 One Projects collection (6 fictional projects) drives Work, Home
-  stacking, and Project pages; `cms/` in repo matches live fields.
-- 🔲 Contact form connected to cory@ignitebright.com, required fields,
-  visible success state — tested end to end.
-- 🔲 Every link resolves; no empty CMS entries; no scratch pages;
+- ✅ Pages complete: Home, Work, Project (CMS template), Studio,
+  Contact, Start Here, Design System, custom 404, Privacy, Terms.
+- ✅ One Projects collection (6 fictional projects) drives Work, Home
+  stacking, and Project pages; `cms/projects.md` + `cms/projects.csv`
+  match the live fields (gate 6 edit test passed).
+- ✅ Contact form connected to cory@ignitebright.com, required fields,
+  visible success state: live test showed validation and the success
+  state, and Cory confirmed the "QA test (Kinetic build)" enquiry arrived
+  (2026-11-30).
+- ✅ Every link resolves (14/14); no empty CMS entries; no scratch pages;
   project titled "Kinetic — Motion Portfolio".
-- 🔲 GoReview audit run, 0 critical issues; H1/landmark/contrast floor
-  per gate 9.
+- ⚠️ H1 / landmark / contrast floor per gate 9: passes. **GoReview audit
+  not run** (needs the Framer editor UI).
 - 🔲 Stranger test: preview clicked through logged-out, every page +
-  form.
+  form (automated crawl done; a human pass is still Cory's).
 
 **Gallery & listing**
 
-- 🔲 Gallery media in `marketplace/` are captures of the actual
-  published preview, badge-free (`00`–`05` + `demo.mp4` per
-  MARKETPLACE_LISTING); demo video checked frame by frame at every
-  transition.
-- 🔲 OG image + favicon set present in `marketplace/` (supplied with
-  the seed repo) and set in the Framer project.
-- 🔲 Listing copy within limits: name "Kinetic" 7 chars (limit 20),
-  byline "Motion portfolio for studios" 28 chars (limit 34), price Free.
+- ✅ Gallery media in `marketplace/` captured from the published preview
+  (`00`–`05` + `demo.mp4`, 20.5s; all re-captured 2026-12-11 after D25/D26), free-plan badge hidden in capture only
+  (D22); video checked at sampled frames, not frame by frame.
+- ✅ OG image + favicon set present in `marketplace/` and set in the
+  Framer project (favicon, Apple touch icon, social image). OG image
+  replaced 2026-12-11: it now calls out the Agent Template (D27).
+- ✅ Listing copy within limits: name "Kinetic" 7 chars (limit 20),
+  byline "Agent-ready motion portfolio" 28 chars (limit 34), price Free.
 - 🔲 Every listing claim re-checked against the shipped template on
-  submission day — "no code components" especially.
+  submission day, especially "no code components" (true at build: none
+  in the project).
+
+**Agent Template (Framer guide "How to create an Agent template" and the Agent Template Kit plugin; D27, D28)**
+
+- ✅ Foundations: 9 color styles in the **Color** folder, 16 text styles
+  in the **Text** folder (the folder names the Kit plugin checks), 3 link
+  styles, all named by role. 81 hardcoded colors replaced with styles.
+  The exceptions are gradients, the ARLO outline ink, and one hover tint.
+- ✅ Components for every repeated part, filed in the Components folder:
+  Section Header, Project Card (Large/Medium/Small), Feature Card
+  (Large/Medium/Small), Testimonial, Stat, Numbered Point, Process Step,
+  Fact, Button, Nav, Submit Button. Instances are bound to the CMS where
+  the content comes from Projects (D28).
+- ✅ Named motion patterns: the Home sections are named `Motion/…`, and the
+  Design System page has a block per pattern with settings and a live
+  example (D28).
+- ✅ Every page uses the Site layout template (nav, closing CTA, footer).
+- ✅ No unused styles or components (audited 2026-12-11).
+- ✅ Layers named: no frames called Frame or Stack on any page, the
+  template or the components (re-checked 2026-12-11).
+- ✅ Design System page (`/design-system`, noindex): every color and text
+  style, every component and variant, layout rules, motion rules plus the
+  seven patterns with live examples, and an example section. Live check:
+  200, no horizontal overflow at 1280 / 390.
+- ✅ Four skills saved in the project (Settings › Skills), on-demand:
+  `design-system`, `add-project`, `tone-it-down`, `launch-check`. Each
+  description is 100 characters or fewer (the Kit plugin's limit). Asset
+  links resolve. Copies in `docs/skills/`.
+- ✅ `/launch-check` run by hand against the live site (2026-12-11): the
+  project page title was missing (now "{Title} — Arlo"), and three
+  images had no alt text (closing CTA background and two Design System
+  examples). Both are fixed. Titles, descriptions, the social image and
+  the 404 are present on every page.
+- ✅ Start Here's "Toning it down" section points to /tone-it-down and
+  /launch-check, with the same rules as the skill.
+- ✅ Listing has a "Ready for the Framer Agent" block naming all four
+  skills (MARKETPLACE_LISTING).
+- 🔲 **Test with real agent requests in a remix** (Cory: the Framer
+  agent can't be driven from the MCP). At least two per skill, see
+  `docs/agent-template.md`. Record each request and outcome here:
+
+  | Request | Result | Skill change |
+  |---|---|---|
+  | | | |
+
+  Wherever the agent guesses, add the rule to the skill and rerun.
+- ✅ **Walkthrough video** `marketplace/walkthrough.mp4` (1:50, 1920×1080,
+  no audio), with custom cover `marketplace/walkthrough-cover.png` (D29).
+  Captioned tour of Home's motion patterns and the Design System page,
+  then the four skills, how to use them, /tone-it-down and Start Here.
+  Source: `marketplace/walkthrough-src/`.
+- ✅ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (1:50, AAC
+  192k). Built from the 14 clips in `marketplace/vo/` and timed to
+  `walkthrough-voiceover.md`. Every clip fits its cue window, none starts
+  with silence, all are 48 kHz mono, and the mix peaks at −0.3 dBFS.
+  `vo-03` was 5 dB quieter than the rest (−21.7 LUFS) and is raised 5 dB
+  in the mix only. **Attach `walkthrough-vo.mp4`**, not the silent
+  `walkthrough.mp4`.
+- 🔲 Watch `walkthrough-vo.mp4` once end to end (Cory) and check that each
+  line lands on its picture.
+- 🔲 **Optional: a live agent clip** (Cory). Framer's guide suggests
+  showing one or two real agent requests and their results. That needs a
+  screen recording of the Framer editor, which can't be made from here.
+  Record about 20s of `/design-system add a careers page` in a remix, and
+  it can be spliced in after the "How to use them" card (about 1:20).
+- 🔲 Composer → Agent tab → mark as Agent Template.
+- 🔲 Account and creator profile at least 7 days old, and no other new
+  template submitted in the last 7 days (Marketplace rule; templates go
+  live without review).
 
 **Cory's steps**
 
+- ✅ Confirmed the QA test enquiry arrived (2026-11-30).
+- 🔲 Run GoReview; fix anything it flags.
 - 🔲 Scroll the published preview end to end, phone + desktop.
 - 🔲 Creator → New Template submission (Free).
 - 🔲 Add live Kinetic URLs to the cross-reference slots in the other
-  catalog listings / Start Here pages.
+  catalog listings / Start Here pages (Start Here's "More from Ignite
+  Bright" cards are named slots with no links yet).
 - 🔲 Optional: Community feed post announcing Kinetic, leading with the
   demo video.

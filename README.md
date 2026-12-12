@@ -5,6 +5,14 @@ around motion: layered parallax, sticky-stacking case studies, a
 horizontal-scroll gallery, and scroll-linked reveals throughout. Scrolling
 the demo *is* the demo.
 
+Kinetic is also an **Agent Template** with four skills: `/design-system`
+builds new pages from Kinetic's own layout template, styles, components
+and motion patterns; `/add-project` writes case studies into the CMS in
+the studio's voice; `/tone-it-down` calms the motion site-wide by a
+factor; `/launch-check` audits the site before launch. A **Design
+System** page shows every building block, including a live example of
+each motion pattern. See `docs/agent-template.md`.
+
 ## Why this exists
 
 Most free Framer portfolios are static grids with a fade-in. Studios whose
@@ -27,6 +35,10 @@ catalog, in the lane of Waymark, Pip, and Snowdrift.
   parallax hero and sticky project facts.
 - **Studio** — about page with layered parallax portraits and a sticky
   manifesto. **Contact** — a working form with a success state.
+- **Design System** (`/design-system`, noindex) — every color style, text
+  style and component variant with a note on when to use it, layout and
+  motion rules, each named motion pattern with a live example, and an
+  example section. The agent's reference page.
 - **Start Here** — an in-template guide to every motion pattern used, where
   it lives, and how to tone it down.
 - One CMS collection (**Projects**, 6 fictional projects) drives the index,
@@ -48,9 +60,7 @@ project imagery. No real brands, no real people, nothing to license.
 
 ## Status
 
-Seeded 2026-11-29, with the full imagery set generated and verified the
-same day: 28 AI images + 6 derived covers under `assets/` (manifest at
-`assets/ASSETS.md`) — the build uploads them as-is. Not yet built in
-Framer. The build runs in a session with Framer tools (Framer MCP) from
-`AGENT_INSTRUCTIONS.md`; see that file §2 for the environment rules and
-the no-Framer-tools fallback path.
+Built 2026-11-30 in Framer via the Framer MCP: project **Kinetic — Motion
+Portfolio**, preview published at https://right-ocelot-077180.framer.app.
+All 10 pages (incl. Design System), 6-item CMS, 11 components, 4 agent skills, desktop / tablet / phone. QA evidence:
+`docs/qa-report.md`; what's still open: `SUBMISSION_CHECKLIST.md`.
