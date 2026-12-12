@@ -80,9 +80,13 @@ Free, as-is.
   has none on submission day.
 - Name-collision check (formal) is a submission-day step
   (SUBMISSION_CHECKLIST).
-- If the earlier "Kinetic Motion" listing is still on hold, edit that
-  listing (rename it to Swerve, replace the gallery, OG image and
-  description) rather than creating a second one, and ask
-  creators@framer.com what was reported (MODERATION_REVIEW_2026-12-12).
-- Listen to `walkthrough-vo.mp4` once end to end. Cues 1 and 14 are
-  trimmed to drop the old name (`marketplace/walkthrough-voiceover.md`).
+- Submit Swerve as a new template (Creator → New Template). Do not
+  edit or resubmit the removed "Kinetic Motion" listing: Framer's
+  removal decision is final for that template, with no re-review after
+  changes, and a new submission is the path they offered. No reply to
+  creators@framer.com (Cory, 2026-12-12;
+  MODERATION_REVIEW_2026-12-12).
+- Listen to `walkthrough-vo.mp4` once end to end. Cues 1 and 14 were
+  re-recorded 2026-12-12 with full Swerve lines, vo-03 was
+  re-recorded at matching loudness, and the walkthrough was remixed
+  (110.0s, ~-17 LUFS; `marketplace/walkthrough-voiceover.md`).
