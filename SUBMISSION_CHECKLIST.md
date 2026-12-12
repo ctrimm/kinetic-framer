@@ -85,7 +85,8 @@ Preview: https://right-ocelot-077180.framer.app
   200, no horizontal overflow at 1280 / 390.
 - ✅ Four skills saved in the project (Settings › Skills), on-demand:
   `design-system`, `add-project`, `tone-it-down`, `launch-check`. Each
-  description is 100 characters or fewer (the Kit plugin's limit). Asset
+  description is 77–88 characters (the Kit plugin's limit is 100;
+  shortened 2026-12-12 to leave margin). Asset
   links resolve. Copies in `docs/skills/`.
 - ✅ `/launch-check` run by hand against the live site (2026-12-11): the
   project page title was missing (now "{Title} — Arlo"), and three

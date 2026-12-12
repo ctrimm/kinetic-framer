@@ -8,17 +8,17 @@ that match the template, calm the motion, and check a site before launch.
 ## Skills (Settings › Skills, saved in the project)
 
 Each skill has a lowercase name, a description of 100 characters or
-fewer (the Kit plugin's limit) and on-demand instructions. The
+fewer (the Kit plugin's limit; ours are 77–88) and on-demand instructions. The
 instructions use "must / prefer / can" wording, say what to protect,
 and end with a "Done means" list, as Framer Academy's skill guidance
 recommends.
 
 | Command | Description (as saved) | Covers |
 |---|---|---|
-| `/design-system` | Build or restyle any page, section or component so it matches Kinetic's styles, parts and motion. | Site layout template; section padding (80/48 desktop, 64/32 tablet, 48/20 phone); Content max width 1344px; colors by role, Accent once per view; a text style for every role; all ten components and when to use each; the seven Motion/ patterns with their default settings; what to protect; what "done" means |
-| `/add-project` | Add or rewrite a case study in the Projects CMS in Arlo's voice, with every field and image filled. | Every Projects CMS field, the Film/Brand/Digital categories, keeping three Featured, Arlo's voice, no real brands or stock |
-| `/tone-it-down` | Make Kinetic's motion quieter across the site by a factor, keeping sticky stacks and reveals. | Scroll Speed toward 100, transform offsets, ticker speed and band skew, and reveal offsets, all scaled by one factor (default 0.5); keeps Sticky Stack, Reveal and the gallery's travel; matches Start Here's "Toning it down" section |
-| `/launch-check` | Audit Kinetic before launch: pages, SEO, styles, form, links, three breakpoints, reduced motion. | Layout template on every page; titles, descriptions, social image, alt text; no raw colors or inline type; unused assets; links, mailto/tel; form destination and success state; three breakpoints; reduced motion. Reports passed / fixed / needs the user |
+| `/design-system` | Build or restyle pages, sections and components with Kinetic's styles, parts and motion. | Site layout template; section padding (80/48 desktop, 64/32 tablet, 48/20 phone); Content max width 1344px; colors by role, Accent once per view; a text style for every role; all ten components and when to use each; the seven Motion/ patterns with their default settings; what to protect; what "done" means |
+| `/add-project` | Add or rewrite a Projects CMS case study in Arlo's voice, with every field filled. | Every Projects CMS field, the Film/Brand/Digital categories, keeping three Featured, Arlo's voice, no real brands or stock |
+| `/tone-it-down` | Calm Kinetic's motion site-wide by a factor; keeps sticky stacks and reveals. | Scroll Speed toward 100, transform offsets, ticker speed and band skew, and reveal offsets, all scaled by one factor (default 0.5); keeps Sticky Stack, Reveal and the gallery's travel; matches Start Here's "Toning it down" section |
+| `/launch-check` | Pre-launch audit: SEO, alt text, styles, links, form, breakpoints, reduced motion. | Layout template on every page; titles, descriptions, social image, alt text; no raw colors or inline type; unused assets; links, mailto/tel; form destination and success state; three breakpoints; reduced motion. Reports passed / fixed / needs the user |
 
 The project is the source of truth. `docs/skills/` holds copies of the
 `design-system`, `tone-it-down` and `launch-check` instructions as saved
