@@ -1,16 +1,11 @@
 # Swerve walkthrough: voice-over script
 
-> **Status:** narrated and mixed (2026-12-11), then rebuilt for the Swerve
-> rename (2026-12-12, D30). The clips are in `vo/`, and the result is
-> `walkthrough-vo.mp4`. The mix raises `vo-03` by 5 dB (`volume=5dB`) to
-> match the other clips' loudness.
->
-> **Cues 1 and 14 are trimmed.** The original `vo-01` and `vo-14` say
-> "Kinetic". The mix uses `vo-01-cut.wav` ("A motion portfolio built for
-> Framer's agent.") and `vo-14-cut.wav` ("Remix it, then ask the agent for
-> the page you're missing."), cut at the natural pause after the name. The
-> card on screen shows "Swerve" both times. Re-recording both with the full
-> lines below is optional; if you do, use them in place of the cuts.
+> **Status:** narrated and mixed (2026-12-11), rebuilt for the Swerve
+> rename (2026-12-12, D30), and re-recorded the same day: cues 1 and 14
+> now say the full Swerve lines below (the trimmed `vo-01-cut.wav` /
+> `vo-14-cut.wav` are gone), and `vo-03` was re-recorded at matching
+> loudness, so the mix needs no per-clip gain. The clips are in `vo/`,
+> and the result is `walkthrough-vo.mp4` (110.0 s, about −17 LUFS).
 
 This is the narration for `marketplace/walkthrough.mp4` (1:50, 1920×1080, no audio).
 Read it in order, one cue at a time. Each cue has a start time and a hard end
