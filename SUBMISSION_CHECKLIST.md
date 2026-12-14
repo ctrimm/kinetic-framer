@@ -115,14 +115,13 @@ Preview: https://right-ocelot-077180.framer.app
   then the four skills, how to use them, /tone-it-down and Start Here.
   Source: `marketplace/walkthrough-src/`.
 - ✅ Voice-over mixed in: `marketplace/walkthrough-vo.mp4` (1:50, AAC
-  192k). Rebuilt 2026-12-12 on the Swerve video. `vo-01` and `vo-14` said
-  "Kinetic", so the mix uses `vo-01-cut` and `vo-14-cut`, trimmed at the
-  pause after the name (D30). Built from the 14 clips in `marketplace/vo/` and timed to
-  `walkthrough-voiceover.md`. Every clip fits its cue window, none starts
-  with silence, all are 48 kHz mono, and the mix peaks at −0.3 dBFS.
-  `vo-03` was 5 dB quieter than the rest (−21.7 LUFS) and is raised 5 dB
-  in the mix only. **Attach `walkthrough-vo.mp4`**, not the silent
-  `walkthrough.mp4`.
+  192k). Rebuilt 2026-12-12 on the Swerve video. Cues 1 and 14 were
+  re-recorded 2026-12-12 with full Swerve lines (D30), and `vo-03` was
+  re-recorded at matching loudness. Built from the 14 clips in
+  `marketplace/vo/` and timed to `walkthrough-voiceover.md`. Every clip
+  fits its cue window, none starts with silence, all are 48 kHz mono,
+  and the remixed walkthrough runs 110.0s at ~-17 LUFS.
+  **Attach `walkthrough-vo.mp4`**, not the silent `walkthrough.mp4`.
 - 🔲 Watch `walkthrough-vo.mp4` once end to end (Cory) and check that each
   line lands on its picture.
 - 🔲 **Optional: a live agent clip** (Cory). Framer's guide suggests
@@ -155,12 +154,14 @@ Preview: https://right-ocelot-077180.framer.app
   "Free, as-is." with no promo line.
 - ✅ Listing says all imagery is AI-generated for the template, and that
   it was built and published on Framer's free plan.
-- ✅ Narration no longer says "Kinetic": cues 1 and 14 are trimmed to
-  drop the name. Optional: re-record both with "Swerve"
-  (`walkthrough-voiceover.md`).
-- 🔲 Email creators@framer.com and ask what was reported on the "Kinetic
-  Motion" listing before resubmitting.
-- 🔲 If that listing is on hold, **edit it** (new name, gallery, OG,
-  description) instead of creating a second listing.
+- ✅ Narration no longer says "Kinetic": cues 1 and 14 were re-recorded
+  2026-12-12 with full Swerve lines, vo-03 was re-recorded at matching
+  loudness, and `walkthrough-vo.mp4` was remixed (110.0s, ~-17 LUFS;
+  `walkthrough-voiceover.md`).
+- 🔲 Submit Swerve as a **new template** (Creator → New Template). Do
+  not edit or resubmit the removed "Kinetic Motion" listing: Framer's
+  removal decision is final for that template, no re-review after
+  changes, new submission welcome. No reply to creators@framer.com
+  (Cory, 2026-12-12).
 - 🔲 Stranger test, GoReview, a remix test in a second account, a real
   phone pass, and the agent tests above, all still open.
